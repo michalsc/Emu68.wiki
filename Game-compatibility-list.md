@@ -2,3 +2,4 @@
 |------|--------|--------|---------------------|--------------|
 |..    | ..     | ..     | ..                  | ..           |
 |Lotus 1,2 and 3|Works |WHDLoad | ICNT 1 NOCACHE |None |
+|Zool |Dont work |WDHLoad | |Graphics corruptions |
