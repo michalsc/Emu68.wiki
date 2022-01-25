@@ -17,6 +17,9 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Yogi Bear and Friends|Works Partialy|WHDLoad|Set in Gui Params 2-1-2-500 fast cache=off|Game plays fine. Sound is all glitchy|20220124|
+|Yogi's Big Clean up|Works|WHDLoad|Default|None|20220124|
+|Yogi's Great Escape|Works Partialy| WHDLoad|Default|Game works. Sound is all Glitchy|20220124
 |Yolanda (files and image version)|Works|WHDLoad|Default|None|20220124|
 |Za Zelazna Brama PL|Works|WHDLoad|Default|None|20220124
 |Zac Mc Kracken|Works|WHDLoad|Default|None|20220124|
