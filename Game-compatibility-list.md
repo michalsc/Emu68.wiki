@@ -17,6 +17,7 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Ziriax|Works|WHDLoad|Default|None|20220124|
 |Zombi|Works|WHDLoad|Default|None|20220124|
 |Zombie Apocalypse|Works|WHDLoad|Default|None|20220124|
 |Zone Warrior|Works|WHDLoad|Default|None|20220124|
