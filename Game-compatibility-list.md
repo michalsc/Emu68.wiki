@@ -17,7 +17,8 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
-|Za Zelazna Brama PL|WHDLoad|Default|None|20220124
+|Yolanda (files and image version)|Works|WHDLoad|Default|None|20220124|
+|Za Zelazna Brama PL|Works|WHDLoad|Default|None|20220124
 |Zac Mc Kracken|Works|WHDLoad|Default|None|20220124|
 |Zany Golf|Works|WHDLoad|Default|None|20220124|
 |Zarathrusta|Works|WHDLoad|Default|None|20220124|
