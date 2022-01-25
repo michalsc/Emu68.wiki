@@ -19,6 +19,7 @@
 |Walker |Works |WHDLoad|Default|None|20220124|
 |Zool |Dont work |WHDLoad | |Graphics corruptions |20220123 |
 |Zool 2 |Works |WHDLoad |Default |None |20220123 |
+|Zoom|Works|WHDLoad|Default|Intro Plays fine,after loading screen you get a black screen. 2-1-2-500 starts the game but graphical glitches occur|20220124|
 |ZOut|Works|WHDLoad|Default|None|20220124|
 |Zyconix|Works|WHDLoad|Default| Intro plays with Graphics Glitches. Game plays fine|20220124|
 |Zynaps |Works |WHDLoad|Default|None|20220124|
