@@ -12,6 +12,7 @@
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
+|Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
 |Zool |Dont work |WHDLoad | |Graphics corruptions |20220123 |
 |Zool 2 |Works |WHDLoad |Default |None |20220123 |
