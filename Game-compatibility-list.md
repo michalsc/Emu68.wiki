@@ -17,6 +17,8 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Xenex|Works|WHDLoad|Default|None|20220124|
+|Xenomorph|Works|WHDLoad|Default|None|20220124|
 |Xenon|Works|WHDLoad|Default|None|20220124|
 |Xenon 2 (all versions)|Works|WHDLoad|Default|None|20220124|
 |Xenophobe|Works|WHDLoad|Default|None|20220124|
