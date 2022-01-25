@@ -4,6 +4,9 @@
 |Apidya| Works |WHDLoad|Default|None|20220124 |
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
+|Indiy500 |Works |WHDLoad|Default|None|20220124|
+|Galaga|Works |HD install|Default|None|20220124|
+|GrandPrix|Works |HD install|Default|None|20220124|
 |Lotus 1|Works |WHDLoad | Set in GUI params 2-1-2-500 |None |20220123 |
 |Lotus 2|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
 |Lotus 3|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
@@ -18,6 +21,3 @@
 |Zool 2 |Works |WHDLoad |Default |None |20220123 |
 |Zyconix|Works|WHDLoad|Default| Intro plays with Graphics Glitches. Game plays fine|20220124|
 |Zynaps |Works |WHDLoad|Default|None|20220124|
-|Indiy500 |Works |WHDLoad|Default|None|20220124|
-|GrandPrix|Works |HD install|Default|None|20220124|
-|Galaga|Works |HD install|Default|None|20220124|
