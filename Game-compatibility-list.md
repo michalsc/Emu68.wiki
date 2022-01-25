@@ -18,3 +18,6 @@
 |Zool 2 |Works |WHDLoad |Default |None |20220123 |
 |Zyconix|Works|WHDLoad|Default| Intro plays with Graphics Glitches. Game plays fine|20220124|
 |Zynaps |Works |WHDLoad|Default|None|20220124|
+|Indiy500 |Works |WHDLoad|Default|None|20220124|
+|GrandPrix|Works |HD install|Default|None|20220124|
+|Galaga|Works |HD install|Default|None|20220124|
