@@ -17,6 +17,7 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Zarathrusta|Works|WHDLoad|Default|None|20220124|
 |Zaxxon 1 MB| Works|WHDLoad|Default|None|20220124|
 |Zaxxon 512 KB|Works|WHDLoad|Default|None|20220124|
 |Zeewolf|Works|WHDLoad|Set in GUI params 2-1-2-500 fast cache=on|Game plays fine. Same issue as zeewolf 2|20220124
