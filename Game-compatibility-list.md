@@ -17,6 +17,8 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Zaxxon 1 MB| Works|WHDLoad|Default|None|20220124|
+|Zaxxon 512 KB|Works|WHDLoad|Default|None|20220124|
 |Zeewolf|Works|WHDLoad|Set in GUI params 2-1-2-500 fast cache=on|Game plays fine. Same issue as zeewolf 2|20220124
 |Zeewolf 2|Works|WHDLoad|Set in GUI params 2-1-2-500 fast cache=off|Game plays fine. SPACE rolls missiles, bullets,etc. last option icon is shown as a glitch. If you hit fire WHDload exits with error "line 1111 emulator" ($2C) at $4 occured| 20220124|
 |Zero Gravity|Works|WHDLoad|Default|None|20220124|
