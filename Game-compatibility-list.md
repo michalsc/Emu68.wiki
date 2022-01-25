@@ -17,6 +17,7 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Zone Warrior|Works|WHDLoad|Default|None|20220124|
 |Zool |Dont work |WHDLoad | |Graphics corruptions |20220123 |
 |Zool 2 |Works |WHDLoad |Default |None |20220123 |
 |Zoom|Works|WHDLoad|Default|Intro Plays fine,after loading screen you get a black screen. 2-1-2-500 starts the game but graphical glitches occur|20220124|
