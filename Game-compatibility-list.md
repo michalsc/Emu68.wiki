@@ -8,6 +8,7 @@
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
+|Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
 |Indiy500 |Works |WHDLoad|Default|None|20220124|
 |Galaga|Works |HD install|Default|None|20220124|
 |GrandPrix|Works |HD install|Default|None|20220124|
@@ -19,6 +20,7 @@
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
+|The secret of Monkey Issland |Works |WHDLoad |None |20220125 |
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
