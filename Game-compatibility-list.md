@@ -15,6 +15,7 @@
 |Lotus 1|Works |WHDLoad | Set in GUI params 2-1-2-500 |None |20220123 |
 |Lotus 2|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
 |Lotus 3|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
+|Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad |Default |None |20220125 |
 |Street Rod |Works partialy |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
 |Rick Dangerous|Works|WHDLoad|Default|None|20220124|
 |Rodland|Works|WHDLoad|Default|None|20220124|
