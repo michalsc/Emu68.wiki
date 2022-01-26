@@ -3,6 +3,8 @@
 |..    | ..     | ...     | ..                  | ..           | .. |
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Apidya| Works |WHDLoad|Default|None|20220124 |
+|Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
+|Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
 |Indiy500 |Works |WHDLoad|Default|None|20220124|
