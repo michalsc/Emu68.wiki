@@ -20,7 +20,7 @@
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
-|The secret of Monkey Issland |Works |WHDLoad |None |20220125 |
+|The secret of Monkey Island |Works |WHDLoad |Default |None |20220125 |
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
