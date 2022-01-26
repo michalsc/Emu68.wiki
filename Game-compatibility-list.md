@@ -5,6 +5,7 @@
 |Apidya| Works |WHDLoad|Default|None|20220124 |
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
+|California Games |Works |WHDLoad |Default |None |20220125|
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Capone |Works |WHDLoad |WHDLoad Opt. Activate CACHE |None |20220125 |
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
