@@ -7,6 +7,7 @@
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
+|DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
 |Indiy500 |Works |WHDLoad|Default|None|20220124|
 |Galaga|Works |HD install|Default|None|20220124|
 |GrandPrix|Works |HD install|Default|None|20220124|
