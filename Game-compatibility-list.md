@@ -8,6 +8,8 @@
 |California Games |Works |WHDLoad |Default |None |20220125|
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Capone |Works |WHDLoad |WHDLoad Opt. Activate CACHE |None |20220125 |
+|Daley Thompson's Olympic Challenge|Works|WHDLoad|Default|None|20220127|
+|Deluxe Strip Poker 2 + Data Disks|Works|WHDLoad|Default|None|20220127|
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
@@ -18,6 +20,7 @@
 |Lotus 1|Works |WHDLoad | Set in GUI params 2-1-2-500 |None |20220123 |
 |Lotus 2|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
 |Lotus 3|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
+|Mixed-Up Mother Goose|Works|WHDLoad|Default|None|20220127|
 |Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad |Default |None |20220125 |
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
@@ -30,6 +33,8 @@
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Street Rod |Works partialy |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
+|The Games Summer Edition|Works|WHDLoad|Default|None|20220127|
+|The Games Winter Edition|Works|WHDLoad|Default|None|20220127|
 |The secret of Monkey Island |Works |WHDLoad |Default |None |20220125 |
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
