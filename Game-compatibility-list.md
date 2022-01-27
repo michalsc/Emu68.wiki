@@ -30,8 +30,9 @@
 |Robocop 2|Works|WHDLoad|Default|None|20220127|
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
-|Superfrog |Works |WHDLoad |Default |None |20220124 |
+|Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
 |Street Rod |Works partialy |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
+|Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
 |The Games Summer Edition|Works|WHDLoad|Default|None|20220127|
 |The Games Winter Edition|Works|WHDLoad|Default|None|20220127|
