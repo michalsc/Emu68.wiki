@@ -22,6 +22,9 @@
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
 |Rick Dangerous|Works|WHDLoad|Default|None|20220124|
+|Rick Dangerous 2|Works|WHDLoad|Default|Nnone|20220127|
+|Robocop|Works|WHDLoad|Default|Intro plays with graphic problem. Game plays fine|20220127|
+|Robocop 2|Works|WHDLoad|Default|None|20220127|
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
