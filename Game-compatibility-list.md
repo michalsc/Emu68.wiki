@@ -2,7 +2,9 @@
 |------|--------|--------|---------------------|--------------|---------------|
 |..    | ..     | ...     | ..                  | ..           | .. |
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
-|Apidya| Works |WHDLoad|Default|None|20220124 |
+|All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |  
+|Apidya| Works | WHDLoad | Default | None | 20220124 |
+|Arkanoid | Works | WHDLoad | Default | None | 20220127 | 
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
 |California Games |Works |WHDLoad |Default |None |20220125|
@@ -26,15 +28,18 @@
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
 |Project X (1992) | Works | WHDLoad | Default | None | 20220127 |
+|Project X (Special Edition 1993) | Works | WHDLoad | Default | None | 20220127 |
+|Qwak | Works | WHDLoad | Default | None | 20220127 |
 |Rick Dangerous|Works|WHDLoad|Default|None|20220124|
 |Rick Dangerous 2|Works|WHDLoad|Default|None|20220127|
-|Robocop|Works|WHDLoad|Default|Intro plays with graphic problem. Game plays fine|20220127|
+|Risky Woods| Don't work | WHDLoad | Default | Freezes with garbage on screen just before starting the level | 20220127 |
+|Robocop| Works | WHDLoad | Default | Intro plays with graphic problem. Game plays fine | 20220127 |
 |Robocop 2|Works|WHDLoad|Default|None|20220127|
 |Rodland|Works|WHDLoad|Default|None|20220124|
-|Shadow Of The Beast|Works|WHDLoad|Default|Don't skip intro!|20220124|
+|Shadow Of The Beast | Works | WHDLoad | Default | Don't skip intro! | 20220124 |
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
 |Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
-|Street Rod |Works partialy |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
+|Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
 |The Games Summer Edition|Works|WHDLoad|Default|None|20220127|
