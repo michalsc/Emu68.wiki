@@ -30,7 +30,7 @@
 |Robocop|Works|WHDLoad|Default|Intro plays with graphic problem. Game plays fine|20220127|
 |Robocop 2|Works|WHDLoad|Default|None|20220127|
 |Rodland|Works|WHDLoad|Default|None|20220124|
-|Shadow Of The Beast|Works|WHDLoad|Default+Don't skip intro!|None|20220124|
+|Shadow Of The Beast|Works|WHDLoad|Default|Don't skip intro!|20220124|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
 |Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
 |Street Rod |Works partialy |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
