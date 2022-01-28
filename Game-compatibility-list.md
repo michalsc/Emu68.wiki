@@ -25,6 +25,7 @@
 |Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad |Default |None |20220125 |
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
+|Project X (1992) | Works | WHDLoad | Default | None | 20220127 |
 |Rick Dangerous|Works|WHDLoad|Default|None|20220124|
 |Rick Dangerous 2|Works|WHDLoad|Default|None|20220127|
 |Robocop|Works|WHDLoad|Default|Intro plays with graphic problem. Game plays fine|20220127|
