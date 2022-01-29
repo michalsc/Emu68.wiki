@@ -48,6 +48,8 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Winter Games|Works|WHDLoad|Default|None|20220129|
+|Winter Olympiad 88|Works|WHDLoad|Default|None|20220129|
 |Xenex|Works|WHDLoad|Default|None|20220124|
 |Xenomorph|Works|WHDLoad|Default|None|20220124|
 |Xenon|Works|WHDLoad|Default|None|20220124|
