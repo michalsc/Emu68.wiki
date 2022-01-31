@@ -7,7 +7,8 @@
 |Altered Best |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
 |Arabian Nights | Works | WHDLoad | Default | None | 20220129 | 
-|Arkanoid | Works | WHDLoad | Default | None | 20220127 | 
+|Arkanoid | Works | WHDLoad | Default | None | 20220127 |
+|Arkanoid Revenge Of Doh | Works | WHDLoad | Default | None | 20220129 | 
 |Assassin Special Edition | Works | WHDLoad | Default | None | 20220129 | 
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
