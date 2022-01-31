@@ -2,6 +2,7 @@
 |------|--------|--------|---------------------|--------------|---------------|
 |..    | ..     | ...     | ..                  | ..           | .. |
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
+|Agony | Works | WHDLoad | Default | None | 20220129 | 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |  
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
 |Arkanoid | Works | WHDLoad | Default | None | 20220127 | 
