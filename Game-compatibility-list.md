@@ -5,6 +5,7 @@
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |  
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
 |Arkanoid | Works | WHDLoad | Default | None | 20220127 | 
+|Assassin Special Edition | Works | WHDLoad | Default | None | 20220129 | 
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
 |California Games |Works |WHDLoad |Default |None |20220125|
