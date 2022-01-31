@@ -4,6 +4,7 @@
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Agony | Works | WHDLoad | Default | None | 20220129 | 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |  
+|Altered Best |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
 |Arkanoid | Works | WHDLoad | Default | None | 20220127 | 
 |Assassin Special Edition | Works | WHDLoad | Default | None | 20220129 | 
