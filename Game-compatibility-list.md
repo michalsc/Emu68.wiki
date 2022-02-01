@@ -13,6 +13,7 @@
 |Assassin Special Edition | Works | WHDLoad | Default | None | 20220129 | 
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
+|Brian the lion|Works|WHDLoad|Default|None|20220129|
 |California Games |Works |WHDLoad |Default |None |20220125|
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Capone |Works |WHDLoad |WHDLoad Opt. Activate CACHE |None |20220125 |
