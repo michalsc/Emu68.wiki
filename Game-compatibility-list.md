@@ -13,6 +13,7 @@
 |Arkanoid Revenge Of Doh | Works | WHDLoad | Default | None | 20220129 | 
 |Assassin Special Edition | Works | WHDLoad | Default | None | 20220129 | 
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
+|Back to the future Part II |Works |WHDLoad |ICNT 1 NOCACHE |None |20220202 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
 |Brian the lion|Works|WHDLoad|Default|None|20220129|
 |California Games |Works |WHDLoad |Default |None |20220125|
