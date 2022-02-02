@@ -40,7 +40,7 @@
 |Rick Dangerous|Works|WHDLoad|Default|None|20220124|
 |Rick Dangerous 2|Works|WHDLoad|Default|None|20220127|
 |Risky Woods| Don't work | WHDLoad | Default | Freezes with garbage on screen just before starting the level | 20220127 |
-|Risky Woods| Works | WHDLoad | ICNT=2 NOCACHE | None | 20220129 |
+|Risky Woods| Works | WHDLoad | ICNT=1 NOCACHE | None | 20220202 |
 |Robocop| Works | WHDLoad | Default | Intro plays with graphic problem. Game plays fine | 20220127 |
 |Robocop 2|Works|WHDLoad|Default|None|20220127|
 |Rodland|Works|WHDLoad|Default|None|20220124|
