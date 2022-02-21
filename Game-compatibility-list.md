@@ -24,6 +24,7 @@
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
 |Duck Tales The Quest For Gold|Works|WHDLoad|WHDLoad Opt. Activate CACHE|None|20220127|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
+|Indiana Jones ad the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
 |Indiy500 |Works |WHDLoad|Default|None|20220124|
 |Galaga|Works |HD install|Default|None|20220124|
@@ -34,6 +35,7 @@
 |Lotus 3|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
 |Mixed-Up Mother Goose|Works|WHDLoad|Default|None|20220127|
 |Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad |Default |None |20220125 |
+|Nicky Boom|Works|WHDLoad|Default|None|20220221|
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
 |Project X (1992) | Works | WHDLoad | Default | None | 20220127 |
@@ -60,6 +62,7 @@
 |Walker |Works |WHDLoad|Default|None|20220124|
 |Winter Games|Works|WHDLoad|Default|None|20220129|
 |Winter Olympiad 88|Works|WHDLoad|Default|None|20220129|
+|World Games|Works|WHDLoad|Default|None|20220221|
 |Xenex|Works|WHDLoad|Default|None|20220124|
 |Xenomorph|Works|WHDLoad|Default|None|20220124|
 |Xenon|Works|WHDLoad|Default|None|20220124|
