@@ -1,6 +1,7 @@
 | Game | Status | Loader | EmuControl settings | Known issues | Emu68 version |
 |------|--------|--------|---------------------|--------------|---------------|
 |..    | ..     | ...     | ..                  | ..           | .. |
+|Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Agony | Works | WHDLoad | Default | None | 20220129 | 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |
@@ -12,6 +13,7 @@
 |Arkanoid | Works | WHDLoad | Default | None | 20220127 |
 |Arkanoid Revenge Of Doh | Works | WHDLoad | Default | None | 20220129 | 
 |Assassin Special Edition | Works | WHDLoad | Default | None | 20220129 | 
+|Axel's Magic Hammer|Works|WHDLoad|Default|None|20220224|
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Back to the future Part II |Works |WHDLoad |ICNT 1 NOCACHE |None |20220202 | 
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
