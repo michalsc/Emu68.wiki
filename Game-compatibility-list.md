@@ -32,6 +32,7 @@
 |Galaga|Works |HD install|Default|None|20220124|
 |GrandPrix|Works |HD install|Default|None|20220124|
 |Great Giana Sisters|Works|WHDLoad|Default|None|20220127|
+|Last Battle |Works ||WHDLoad | Set in Gui params 2-1-2-500 |Lots of Sound Glitches and after playing some minutes you get an Error Line 1111 emu ($2C) | 20220227
 |Leander|Works |WHDLoad |Default |None |20220227|
 |Lotus 1|Works |WHDLoad | Set in GUI params 2-1-2-500 |None |20220123 |
 |Lotus 2|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
