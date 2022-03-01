@@ -14,6 +14,6 @@
 |PC-Task|Works|Default|||20220228|
 |Sculpt Animate 4D v2.09c|ftp version works, int version does not!|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
-|VistaPro3.0|Works|Default||You have to make changes for it to work (modify the executable file and create a screen with modepro)|20220228|
+|VistaPro3.0|Works|Default||You have to make modifications for it to work (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 
 
