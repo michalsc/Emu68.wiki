@@ -10,9 +10,13 @@
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)||20220228|
 |Frodo|Works|Default|||20220228|
+|Iconian 2.98u|Works|Default|||20220228|
 |InterChange_Plus|Works|Default|||20220228|
+|MAinActor 1.55|Works|Default|||20220228|
+|MAinActor Broadcast 1.04|Works|Default|||20220228|
 |Mame 0.34|Works|Default||Not test all games ;-)|20220228|
 |MakePath (for VistaPro)|Works|Default||Version 881 works|20220228|
+|MorphPlus|Works|Default|||20220228|
 |PC-Task|Works|Default|||20220228|
 |Real3D V3|Works|Default|||20220228|
 |PerfectPaint|Works|Default|||20220228|
