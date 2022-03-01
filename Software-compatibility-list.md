@@ -28,6 +28,6 @@
 |SnoopDos|Works|Default|||20220228|
 |Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
-|VistaPro3.0|Works|Default||You have to make modifications for it to work (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
+|VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 
 
