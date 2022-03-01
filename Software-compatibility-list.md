@@ -1,7 +1,8 @@
 | Name | Status | EmuControl settings | Known issues | Remark | Emu68 version |
 |------|--------|---------------------|--------------|--------|---------------|
 |..    | ..     | ..                  | ..           | .. | .. |
-|Imagine 4.0|Works|Default|None|Works in RTG with ModePro|20220228|
+|Apdf|Does not work|Default|||20220228|
+|Imagine 4.0|Works|Default|None|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
 |Imagine 5.0|Partially works|Default|Various problems| |20220228|
 |Imagine 5.17|Partially works|Default|Problem in the modeler, Does not render image||20220228|
 |Imagine 5.19|Partially works|Default|Does not load objects correctly, keyboard key problem.|Allows you to quck render when creating an object |20220228|
@@ -10,9 +11,14 @@
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)||20220228|
 |Frodo|Works|Default|||20220228|
 |InterChange_Plus|Works|Default|||20220228|
-|Mame|Works|Default|||20220228|
+|Mame 0.34|Works|Default||Not test all games ;-)|20220228|
+|MakePath (for VistaPro)|Works|Default||Version 881 works|20220228|
 |PC-Task|Works|Default|||20220228|
-|Sculpt Animate 4D v2.09c|ftp version works, int version does not!|Default|||20220228|
+|Real3D V3|Works|Default|||20220228|
+|PerfectPaint|Works|Default|||20220228|
+|RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
+|RnoPDF|Works|Default|||20220228|
+|Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 
