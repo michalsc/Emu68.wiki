@@ -1,7 +1,9 @@
 | Name | Status | EmuControl settings | Known issues | Remark | Emu68 version |
 |------|--------|---------------------|--------------|--------|---------------|
 |..    | ..     | ..                  | ..           | .. | .. |
+|AGA-Morph V2.2|Works|Default|||20220228|
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
+|Cinemorph 1.01|Works|Default|||20220228|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)||20220228|
