@@ -19,6 +19,7 @@
 |MakePath (for VistaPro)|Works|Default||Version 881 works|20220228|
 |MorphPlus|Works|Default|||20220228|
 |PC-Task|Works|Default|||20220228|
+|Real3D V1.4.2|Works|Default|||20220228|
 |Real3D V3|Works|Default|||20220228|
 |PicShow|Works|Default|||20220228|
 |PerfectPaint|Works|Default|||20220228|
