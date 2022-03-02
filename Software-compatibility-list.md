@@ -8,10 +8,10 @@
 |Frodo|Works|Default|||20220228|
 |GfxCon|Works|Default|||20220228|
 |Iconian 2.98u|Works|Default|||20220228|
-|Imagine 4.0|Works|Default|None|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
+|Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
 |Imagine 5.0|Partially works|Default|Various problems| |20220228|
-|Imagine 5.17|Partially works|Default|Problem in the modeler, Does not render image||20220228|
-|Imagine 5.19|Partially works|Default|Does not load objects correctly, keyboard key problem.|Allows you to quck render when creating an object |20220228|
+|Imagine 5.17|Partially works|Default|Stage keyboard problem||20220228|
+|Imagine 5.19|Partially works (but unusable)|Default|Does not load objects correctly, keyboard key problem, Unable to render (can't load objects)|Allows you to quck render when creating an object |20220228|
 |InterChange_Plus|Works|Default|||20220228|
 |MAinActor 1.55|Works|Default|||20220228|
 |MAinActor Broadcast 1.04|Works|Default|||20220228|
