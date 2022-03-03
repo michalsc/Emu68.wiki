@@ -33,5 +33,5 @@
 |ShowObj|Works|Default|||20220228|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
-|Mand2000/Mand2000demo   | Works partialy | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
+|Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
 
