@@ -26,6 +26,7 @@
 |Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
 |Duck Tales The Quest For Gold|Works|WHDLoad|WHDLoad Opt. Activate CACHE|None|20220127|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
+|Full Contact |Runs too fast |WHDLoad |Default |None |20220304 |
 |Indiana Jones ad the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
 |Indiy500 |Works |WHDLoad|Default|None|20220124|
