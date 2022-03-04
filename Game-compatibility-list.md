@@ -65,6 +65,7 @@
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
+|Wings|Runs too fast |WHDLoad |Default |None |20220304 |
 |Winter Games|Works|WHDLoad|Default|None|20220129|
 |Winter Olympiad 88|Works|WHDLoad|Default|None|20220129|
 |World Games|Works|WHDLoad|Default|None|20220221|
