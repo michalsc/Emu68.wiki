@@ -1,6 +1,7 @@
 | Name | Status | EmuControl settings | Known issues | Remark | Emu68 version |
 |------|--------|---------------------|--------------|--------|---------------|
 |..    | ..     | ..                  | ..           | .. | .. |
+|ADPro 2.5|Works|Default|||20220228|
 |AGA-Morph V2.2|Works|Default|||20220228|
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
 |Cinemorph 1.01|Works|Default|||20220228|
@@ -18,6 +19,7 @@
 |MAinActor 1.55|Works|Default|||20220228|
 |MAinActor Broadcast 1.04|Works|Default|||20220228|
 |Mame 0.34|Works|Default||Not test all games ;-)|20220228|
+|Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
 |MakePath (for VistaPro)|Works|Default||Version 881 works|20220228|
 |MorphPlus|Works|Default|||20220228|
 |PC-Task|Works|Default|||20220228|
@@ -28,10 +30,11 @@
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
 |RnoPDF|Works|Default|||20220228|
 |Scout|Works|Default|||20220228|
+|Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
 |SnoopDos|Works|Default|||20220228|
 |Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
-|Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
-|Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
+
+
 
