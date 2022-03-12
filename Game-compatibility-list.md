@@ -33,6 +33,7 @@
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
 |Indiy500 |Works |WHDLoad|Default|None|20220124|
 |Galaga|Works |HD install|Default|None|20220124|
+|Gods|Works |WHDLoad|Default|Random Slowdowns|20220312|
 |GrandPrix|Works |HD install|Default|None|20220124|
 |Great Giana Sisters|Works|WHDLoad|Default|None|20220127|
 |Last Battle |Works |WHDLoad |Set in Gui params 2-1-2-500 |Lots of Sound Glitches and after playing some minutes you get an Error Line 1111 emu ($2C) | 20220227
