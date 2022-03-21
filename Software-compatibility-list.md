@@ -5,16 +5,18 @@
 |AGA-Morph V2.2|Works|Default|||20220228|
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
 |Cinemorph 1.01|Works|Default|||20220228|
+|Delitracker 2|Works|Default|||20220321|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)||20220228|
 |Frodo|Works|Default|||20220228|
 |GfxCon|Works|Default|||20220228|
+|HippoPlayer 2.45|Works|Default|||20220321|
 |Iconian 2.98u|Works|Default|||20220228|
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
 |Imagine 5.0|Partially works|Default|Various problems| |20220228|
-|Imagine 5.17|Partially works|Default|Stage keyboard problem||20220228|
-|Imagine 5.19|Partially works (but unusable)|Default|Does not load objects correctly, keyboard key problem, Unable to render (can't load objects)|Allows you to quck render when creating an object |20220228|
+|Imagine 5.17|Partially works|Default|Stage keyboard problem||20220228 - 20220321|
+|Imagine 5.19|Partially works (but unusable)|Default|Does not load objects correctly, keyboard key problem, Unable to render (can't load objects)|Allows you to quck render when creating an object |20220228 - 20220321|
 |InterChange_Plus|Works|Default|||20220228|
 |MAinActor 1.55|Works|Default|||20220228|
 |MAinActor Broadcast 1.04|Works|Default|||20220228|
@@ -22,6 +24,8 @@
 |Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
 |MakePath (for VistaPro)|Works|Default||Version 881 works|20220228|
 |MorphPlus|Works|Default|||20220228|
+|OctalMed Soundstudio 1.03c|Works|Default|||20220321|
+|OctalMed Soundstudio 2 (demo)|Works|Default|||20220321|
 |PC-Task|Works|Default|||20220228|
 |Real3D V1.4.2|Works|Default|||20220228|
 |Real3D V3|Works|Default|||20220228|
@@ -35,6 +39,6 @@
 |Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
-
+|Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
 
 
