@@ -8,7 +8,7 @@
 |Delitracker 2|Works|Default|||20220321|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
-|DigitalAlmanac|Partially works|Default|Crashes often (loading data?)||20220228|
+|DigitalAlmanac|Partially works|Default|Crashes often (loading data?) - Crash less often with build 20220321||20220228 - 20220321|
 |Frodo|Works|Default|||20220228|
 |GfxCon|Works|Default|||20220228|
 |HippoPlayer 2.45|Works|Default|||20220321|
