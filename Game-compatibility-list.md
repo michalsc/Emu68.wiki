@@ -50,6 +50,10 @@
 |Oh No! More Lemmings|Works |WHDLoad |Default |None |20220227|
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
+|Pinball Dreams|Works |WHDLoad |Default |None |20220321|
+|Pinball Fantasies|Works |WHDLoad |Default |None |20220321|
+|Populous|Works |WHDLoad |Default |None |20220321|
+|Populous 2|Works |WHDLoad |Default |None |20220321|
 |Project X (1992) | Works | WHDLoad | Default | None | 20220127 |
 |Project X (Special Edition 1993) | Works | WHDLoad | Default | None | 20220127 |
 |Qwak | Works | WHDLoad | Default | None | 20220127 |
@@ -62,6 +66,7 @@
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |Second Samurai | Works | WHDLoad | Default | None | 20220304 |
 |Shadow Of The Beast | Works | WHDLoad | Default | Don't skip intro! | 20220124 |
+|SimCity|Works| WHDLoad |Default|None|20220321|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
 |Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
 |Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
