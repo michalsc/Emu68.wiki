@@ -72,6 +72,7 @@
 |Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
+|Teenage Queen|Doesn't work|Floppy|Default|None|20220402|
 |The Games Summer Edition|Works|WHDLoad|Default|None|20220127|
 |The Games Winter Edition|Works|WHDLoad|Default|None|20220127|
 |The secret of Monkey Island |Works |WHDLoad |Default |None |20220125 |
