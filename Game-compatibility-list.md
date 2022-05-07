@@ -16,6 +16,7 @@
 |Axel's Magic Hammer|Works|WHDLoad|Default|None|20220224|
 |Back to the future Part II |Dont Work |WHDLoad |Default |Freeze in the first level |20220125 | 
 |Back to the future Part II |Works |WHDLoad |ICNT 1 NOCACHE |None |20220202 | 
+|Badlands|Works|WHDLoad|Default|None|20220216|
 |Batman The Movie 1Disk or 2Disk |Dont Work |WHDLoad |Default |Graphic problem |20220125 |
 |Brian the lion|Works|WHDLoad|Default|None|20220129|
 |California Games |Works |WHDLoad |Default |None |20220125|
