@@ -12,7 +12,7 @@
 |Frodo|Works|Default|||20220228|
 |GfxCon|Works|Default|||20220228|
 |HippoPlayer 2.45|Works|Default|||20220321|
-|Hatari V1.3.1|Works|Default|||20220527|
+|Hatari V1.3.1|Works Graphics problem !|Default|||20220606|
 |Iconian 2.98u|Works|Default|||20220228|
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
 |Imagine 5.0|Partially works|Default|Various problems| |20220228|
