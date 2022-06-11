@@ -1,12 +1,15 @@
 | Game | Status | Loader | EmuControl settings | Known issues | Emu68 version |
 |------|--------|--------|---------------------|--------------|---------------|
 |..    | ..     | ...     | ..                  | ..           | .. |
+|1000 Miglia| Works | WHDLoad | Default | None | 20220610 |
+|1869 ECS | Works | WHDLoad | Default | None | 20220610 |
+|1943 | Works | WHDLoad | Default | None | 20220610 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Agony | Works | WHDLoad | Default | None | 20220129 | 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |
 |All Terrain Racing | Work | WHDLoad |ICNT 1 NOCACHE | None | 20220202 |  
-|Altered Best |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
+|Altered Beast |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Another World | Works | WHDLoad | Default | None | 20220129 | 
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
 |Arabian Nights | Works | WHDLoad | Default | None | 20220129 | 
