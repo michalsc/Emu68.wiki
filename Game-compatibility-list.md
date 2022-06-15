@@ -6,6 +6,7 @@
 |1943 | Works | WHDLoad | Default | None | 20220610 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
+|Advantage Tennis | Works | WHDLoad | Default | None | 20220610 |
 |Agony | Works | WHDLoad | Default | None | 20220129 | 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |
 |All Terrain Racing | Work | WHDLoad |ICNT 1 NOCACHE | None | 20220202 |  
