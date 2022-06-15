@@ -61,6 +61,7 @@
 |Project X (1992) | Works | WHDLoad | Default | None | 20220127 |
 |Project X (Special Edition 1993) | Works | WHDLoad | Default | None | 20220127 |
 |Qwak | Works | WHDLoad | Default | None | 20220127 |
+|Rally Championship ECS | Works | WHDLoad | Default | None | 20220510 |
 |Rick Dangerous|Works|WHDLoad|Default|None|20220124|
 |Rick Dangerous 2|Works|WHDLoad|Default|None|20220127|
 |Risky Woods| Don't work | WHDLoad | Default | Freezes with garbage on screen just before starting the level | 20220127 |
