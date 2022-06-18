@@ -52,6 +52,7 @@
 |Mixed-Up Mother Goose|Works|WHDLoad|Default|None|20220127|
 |Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad |Default |None |20220125 |
 |Nicky Boom|Works|WHDLoad|Default|None|20220221|
+|Nigel Mansells World Championship OCS/ECS | Works | WHDLoad | Default | None | 20220613 |
 |Oh No! More Lemmings|Works |WHDLoad |Default |None |20220227|
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
