@@ -53,6 +53,7 @@
 |Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad |Default |None |20220125 |
 |Navy Seals | Works | WHDLoad | CaffeineOS 845 Turtle Mode ICNT=2 NOCACHE S | None | 20220613 |
 |Nebulus |Works |WHDLoad |CaffeineOS 845 Turtle Mode ICNT=2 NOCACHE S | None | 20220613 |
+|Nebulus 2|Works |WHDLoad |CaffeineOS 845 Turtle Mode ICNT=2 NOCACHE S | None | 20220613 |
 |Nicky Boom|Works|WHDLoad|Default|None|20220221|
 |Nigel Mansells World Championship OCS/ECS | Works | WHDLoad | Default | None | 20220613 |
 |Oh No! More Lemmings|Works |WHDLoad |Default |None |20220227|
