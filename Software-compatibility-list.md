@@ -42,7 +42,7 @@
 |Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
 |StonAmiga|works but display problem|Default|||20220527|
-|VidiAmigaRT|Works|Default||Just tested the visualization part. Not test the digitalization part.|20220228|
+|VidiAmigaRT|Works|Default||Just tested the visualization part. Not test the digitalization part.|20220613|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
 
