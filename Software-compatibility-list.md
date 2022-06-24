@@ -4,6 +4,7 @@
 |ADPro 2.5|Works|Default|||20220228|
 |AGA-Morph V2.2|Works|Default|||20220228|
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
+|Ar Effect 4|Works|Default|||20220613|
 |Cinemorph 1.01|Works|Default|||20220228|
 |Delitracker 2|Works|Default|||20220321|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
@@ -41,6 +42,7 @@
 |Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
 |StonAmiga|works but display problem|Default|||20220527|
+|VidiAmigaRT|Works|Default||Just tested the visualization part. Not test the digitalization part.|20220228|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
 
