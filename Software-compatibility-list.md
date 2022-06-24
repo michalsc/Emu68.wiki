@@ -11,6 +11,7 @@
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?) - Crash less often with build 20220321||20220228 - 20220321|
 |Frodo|Works|Default|||20220228|
+|fxPaint 2 and 2.01|Works|Default|| !! v2.02 does not work  !!|20220613|
 |GfxCon|Works|Default|||20220228|
 |HippoPlayer 2.45|Works|Default|||20220321|
 |Hatari V1.3.1|Works Graphics problem !|Default|||20220606|
