@@ -28,11 +28,13 @@
 |Capone |Works |WHDLoad |WHDLoad Opt. Activate CACHE |None |20220125 |
 |Daley Thompson's Olympic Challenge|Works|WHDLoad|Default|None|20220127|
 |Deluxe Strip Poker 2 + Data Disks|Works|WHDLoad|Default|None|20220127|
-|Diablo / DevilutionX|Dont work |68k port |Default|Player sprite not visable |20220124|
+|D/Generation |Works |WHDLoad |Default |None|20220610|
+|Diablo / DevilutionX|Works |68k port |Default|None |20220610|
 |Duck Tales The Quest For Gold|Works|WHDLoad|WHDLoad Opt. Activate CACHE|None|20220127|
 |Dungeon Master|Works|WHDLoad|WHDLoad|None|20220304|
 |Dungeon Master 2|Works|WHDLoad|WHDLoad|None|20220304|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
+|Frontier: Elite 2 |Works|WHDLoad|Default|None|20220610|
 |Full Contact |Works |WHDLoad |Default |Runs too fast |20220304 |
 |Indiana Jones ad the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
@@ -41,6 +43,7 @@
 |Gods|Works |WHDLoad|Default|Random Slowdowns|20220312|
 |GrandPrix|Works |HD install|Default|None|20220124|
 |Great Giana Sisters|Works|WHDLoad|Default|None|20220127|
+|Harlequin |Works|WHDLoad|Default|None|20220610|
 |Last Battle |Works |WHDLoad |Set in Gui params 2-1-2-500 |Lots of Sound Glitches and after playing some minutes you get an Error Line 1111 emu ($2C) | 20220227
 |Leander|Works |WHDLoad |Default |None |20220227|
 |Lemmings|Works |WHDLoad |Default |None |20220227|
@@ -78,14 +81,18 @@
 |SimCity|Works| WHDLoad |Default|None|20220321|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
 |Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
+|Steel Empire |Works|WHDLoad|Default|None|20220610|
 |Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
+|Stunt Car Racer |Works Partially |WHDLoad |Default | Runs too fast, graphical problems. Runs too slowly with NOCACHE but without graphical issues |20220610 |
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
 |Teenage Queen|Doesn't work|Floppy|Default|None|20220402|
+|The Chaos Engine|Works|WHDLoad|Default|None|20220610|
 |The Games Summer Edition|Works|WHDLoad|Default|None|20220127|
 |The Games Winter Edition|Works|WHDLoad|Default|None|20220127|
 |The secret of Monkey Island |Works |WHDLoad |Default |None |20220125 |
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
+|Turrican 2 |Works Partially |WHDLoad |Default |Some audio problems| 20220610 |
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
 |Wings|Works |WHDLoad |Default |Runs too fast |20220304 |
@@ -121,7 +128,7 @@
 |Zombi|Works|WHDLoad|Default|None|20220124|
 |Zombie Apocalypse|Works|WHDLoad|Default|None|20220124|
 |Zone Warrior|Works|WHDLoad|Default|None|20220124|
-|Zool |Dont work |WHDLoad | |Graphics corruptions |20220123 |
+|Zool |Dont work |WHDLoad | |Graphics corruptions |20220610 |
 |Zool 2 |Works |WHDLoad |Default |None |20220123 |
 |Zoom|Works|WHDLoad|Default|Intro Plays fine,after loading screen you get a black screen. 2-1-2-500 CacheOff starts the game but graphical glitches occur|20220124|
 |ZOut|Works|WHDLoad|Default|None|20220124|
