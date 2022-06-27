@@ -34,6 +34,8 @@
 |Dungeon Master|Works|WHDLoad|WHDLoad|None|20220304|
 |Dungeon Master 2|Works|WHDLoad|WHDLoad|None|20220304|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
+|Fighter Bomber|Dont work|WHDLoad|Default|Graphical corruption, missing audio|20220610|
+|Formula One Grand Prix|Works|WHDLoad|Default|None|20220610|
 |Frontier: Elite 2 |Works|WHDLoad|Default|None|20220610|
 |Full Contact |Works |WHDLoad |Default |Runs too fast |20220304 |
 |Indiana Jones ad the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
@@ -96,6 +98,7 @@
 |The secret of Monkey Island |Works |WHDLoad |Default |None |20220125 |
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Turrican 2 |Works Partially |WHDLoad |Default |Some audio problems| 20220610 |
+|Valhalla and the Lord of Infinity|Works|WHDLoad|Default|None|20220610|
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Walker |Works |WHDLoad|Default|None|20220124|
 |Wings|Works |WHDLoad |Default |Runs too fast |20220304 |
