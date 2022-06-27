@@ -58,6 +58,7 @@
 |Nebulus |Works |WHDLoad |CaffeineOS 845 Turtle Mode ICNT=2 NOCACHE S | None | 20220613 |
 |Nicky Boom|Works|WHDLoad|Default|None|20220221|
 |Nigel Mansells World Championship OCS/ECS | Works | WHDLoad | Default | None | 20220613 |
+|No Second Prize |Dont work |WHDLoad |Default |Black screen, locks computer on startup|20220610|
 |Oh No! More Lemmings|Works |WHDLoad |Default |None |20220227|
 |Paperboy |Works |WHDLoad |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad |Default |None |20220125 |
@@ -81,7 +82,7 @@
 |SimCity|Works| WHDLoad |Default|None|20220321|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
 |Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
-|Steel Empire |Works|WHDLoad|Default|None|20220610|
+|Steel Empire |Works Partially|WHDLoad|Default|Minor audio glitches, inconsistent framerate|20220610|
 |Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
 |Stunt Car Racer |Works Partially |WHDLoad |Default | Runs too fast, graphical problems. Runs too slowly with NOCACHE but without graphical issues |20220610 |
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
