@@ -38,7 +38,8 @@
 |Full Contact |Works |WHDLoad |Default |Runs too fast |20220304 |
 |Indiana Jones ad the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
-|Indiy500 |Works |WHDLoad|Default|None|20220124|
+|Indy500 |Works |WHDLoad|Default|None|20220124|
+|Indy Heat |Works |WHDLoad |Default |None |20220610|
 |Galaga|Works |HD install|Default|None|20220124|
 |Gods|Works |WHDLoad|Default|Random Slowdowns|20220312|
 |GrandPrix|Works |HD install|Default|None|20220124|
