@@ -104,6 +104,7 @@
 |The Games Summer Edition|Works|WHDLoad|Default|None|20220127|
 |The Games Winter Edition|Works|WHDLoad|Default|None|20220127|
 |The secret of Monkey Island |Works |WHDLoad |Default |None |20220125 |
+|Tinyus|Works|Native 68k|Default|None|20220610|
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Turrican 2 |Works Partially |WHDLoad |Default |Some audio problems| 20220610 |
 |Valhalla and the Lord of Infinity|Works|WHDLoad|Default|None|20220610|
@@ -135,6 +136,7 @@
 |Zarathrusta|Works|WHDLoad|Default|None|20220124|
 |Zaxxon 1 MB| Works|WHDLoad|Default|None|20220124|
 |Zaxxon 512 KB|Works|WHDLoad|Default|None|20220124|
+|ZDoom|Works|68k port|Default|None|20220610|
 |Zeewolf|Works|WHDLoad|Set in GUI params 2-1-2-500 fast cache=on|Game plays fine. Same issue as zeewolf 2|20220124
 |Zeewolf 2|Works|WHDLoad|Set in GUI params 2-1-2-500 fast cache=off|Game plays fine. SPACE rolls missiles, bullets,etc. last option icon is shown as a glitch. If you hit fire WHDload exits with error "line 1111 emulator" ($2C) at $4 occured| 20220124|
 |Zero Gravity|Works|WHDLoad|Default|None|20220124|
