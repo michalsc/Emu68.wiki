@@ -8,6 +8,7 @@
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Advantage Tennis | Works | WHDLoad | Default | None | 20220610 |
 |Agony | Works | WHDLoad | Default | None | 20220129 |
+|Alien3|Dont work|WHDLoad|Default|Graphical corruption, quickly crashes|20220610|
 |Alien Breed|Works|WHDLoad|Default|None|20220610| 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |
 |All Terrain Racing | Work | WHDLoad |ICNT 1 NOCACHE | None | 20220202 |  
@@ -50,7 +51,7 @@
 |Hired Guns|Works partially|WHDLoad|Default|Campaign mode never finishes loading, training works|20220610|
 |Indiana Jones and the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
-|Indy500 |Works |WHDLoad|Default|None|20220124|
+|Indianapolis 500 |Works Partially |WHDLoad|Default|Glitchy, invisible opponents?|20220124|
 |Indy Heat |Works |WHDLoad |Default |None |20220610|
 |James Pond 2: Robocod|Works Partially|WHDLoad|Default|Audio inaccurate|20220610|
 |Knights of the Sky|Works Partially |WHDLoad |Default |Crashes on exit |20220610|
