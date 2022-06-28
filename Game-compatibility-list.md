@@ -38,15 +38,17 @@
 |Formula One Grand Prix|Works|WHDLoad|Default|None|20220610|
 |Frontier: Elite 2 |Works|WHDLoad|Default|None|20220610|
 |Full Contact |Works |WHDLoad |Default |Runs too fast |20220304 |
-|Indiana Jones ad the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
-|Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
-|Indy500 |Works |WHDLoad|Default|None|20220124|
-|Indy Heat |Works |WHDLoad |Default |None |20220610|
 |Galaga|Works |HD install|Default|None|20220124|
 |Gods|Works |WHDLoad|Default|Random Slowdowns|20220312|
 |GrandPrix|Works |HD install|Default|None|20220124|
 |Great Giana Sisters|Works|WHDLoad|Default|None|20220127|
 |Harlequin |Works|WHDLoad|Default|None|20220610|
+|Hired Guns|Works partially|WHDLoad|Default|Campaign mode never finishes loading, training works|20220610|
+|Indiana Jones and the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
+|Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
+|Indy500 |Works |WHDLoad|Default|None|20220124|
+|Indy Heat |Works |WHDLoad |Default |None |20220610|
+|James Pond 2: Robocod|Works Partially|WHDLoad|Default|Audio inaccurate|20220610|
 |Knights of the Sky|Works Partially |WHDLoad |Default |Crashes on exit |20220610|
 |Last Battle |Works |WHDLoad |Set in Gui params 2-1-2-500 |Lots of Sound Glitches and after playing some minutes you get an Error Line 1111 emu ($2C) | 20220227
 |Leander|Works |WHDLoad |Default |None |20220227|
