@@ -7,7 +7,8 @@
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Advantage Tennis | Works | WHDLoad | Default | None | 20220610 |
-|Agony | Works | WHDLoad | Default | None | 20220129 | 
+|Agony | Works | WHDLoad | Default | None | 20220129 |
+|Alien Breed|Works|WHDLoad|Default|None|20220610| 
 |All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |
 |All Terrain Racing | Work | WHDLoad |ICNT 1 NOCACHE | None | 20220202 |  
 |Altered Beast |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
@@ -34,11 +35,14 @@
 |Dungeon Master|Works|WHDLoad|WHDLoad|None|20220304|
 |Dungeon Master 2|Works|WHDLoad|WHDLoad|None|20220304|
 |DylanDog the murderers |Dont work |WHDLoad |Default |Freeze or reset Amiga |20220125 |
+|Elite|Works|WHDLoad|Default|None|20220610|
 |Fighter Bomber|Dont work|WHDLoad|Default|Graphical corruption, missing audio|20220610|
 |Formula One Grand Prix|Works|WHDLoad|Default|None|20220610|
 |Frontier: Elite 2 |Works|WHDLoad|Default|None|20220610|
 |Full Contact |Works |WHDLoad |Default |Runs too fast |20220304 |
+|Fury of the Furries|Works|WHDLoad|Default|None|20220610|
 |Galaga|Works |HD install|Default|None|20220124|
+|Gobliiins|Works|WHDLoad|Default|None|20220610|
 |Gods|Works |WHDLoad|Default|Random Slowdowns|20220312|
 |GrandPrix|Works |HD install|Default|None|20220124|
 |Great Giana Sisters|Works|WHDLoad|Default|None|20220127|
@@ -83,6 +87,7 @@
 |Robocop| Works | WHDLoad | Default | Intro plays with graphic problem. Game plays fine | 20220127 |
 |Robocop 2|Works|WHDLoad|Default|None|20220127|
 |Rodland|Works|WHDLoad|Default|None|20220124|
+|Saint Dragon|Works|WHDLoad|Default|Perhaps a little slow|20220610|
 |Second Samurai | Works | WHDLoad | Default | None | 20220304 |
 |Shadow Of The Beast | Works | WHDLoad | Default | Don't skip intro! | 20220124 |
 |SimCity|Works| WHDLoad |Default|None|20220321|
