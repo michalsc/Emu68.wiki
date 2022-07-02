@@ -15,6 +15,7 @@
 |Altered Beast |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Another World | Works | WHDLoad | Default | None | 20220129 | 
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
+|Apocalypse|Works partially|WHDLoad|Default|Crashes after a few minutes|20220610|
 |Arabian Nights | Works | WHDLoad | Default | None | 20220129 | 
 |Arkanoid | Works | WHDLoad | Default | None | 20220127 |
 |Arkanoid Revenge Of Doh | Works | WHDLoad | Default | None | 20220129 | 
@@ -59,6 +60,7 @@
 |Leander|Works |WHDLoad |Default |None |20220227|
 |Lemmings|Works |WHDLoad |Default |None |20220227|
 |Lemmings 2: The Tribes|Works |WHDLoad |Default |None |20220227|
+|Locomotion|Works|WHDLoad|Default|None|20220610|
 |Lotus 1|Works |WHDLoad | Set in GUI params 2-1-2-500 |None |20220123 |
 |Lotus 2|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
 |Lotus 3|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
@@ -90,6 +92,7 @@
 |Rodland|Works|WHDLoad|Default|None|20220124|
 |Saint Dragon|Works|WHDLoad|Default|Perhaps a little slow|20220610|
 |Second Samurai | Works | WHDLoad | Default | None | 20220304 |
+|Sensible Train Spotting|Works|WHDLoad|Default|None|20220610|
 |Shadow Of The Beast | Works | WHDLoad | Default | Don't skip intro! | 20220124 |
 |SimCity|Works| WHDLoad |Default|None|20220321|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
