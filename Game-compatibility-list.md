@@ -10,8 +10,7 @@
 |Agony | Works | WHDLoad | Default | None | 20220129 |
 |Alien3|Dont work|WHDLoad|Default|Graphical corruption, quickly crashes|20220610|
 |Alien Breed|Works|WHDLoad|Default|None|20220610| 
-|All Terrain Racing | Doesn't work | WHDLoad |Default | Broken graphics in the menus - crashes starting the level | 20220127 |
-|All Terrain Racing | Work | WHDLoad |ICNT 1 NOCACHE | None | 20220202 |  
+|All Terrain Racing | Works | WHDLoad |ICNT 1 NOCACHE | None | 20220202 |  
 |Altered Beast |  Works | WHDLoad | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Another World | Works | WHDLoad | Default | None | 20220129 | 
 |Apidya| Works | WHDLoad | Default | None | 20220124 |
@@ -112,6 +111,7 @@
 |Turrican 2 |Works Partially |WHDLoad |Default |Some audio problems| 20220610 |
 |Valhalla and the Lord of Infinity|Works|WHDLoad|Default|None|20220610|
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
+|Vroom|Doesn't work|WHDLoad|Default|Black/corrupt start screen|20220610|
 |Walker |Works |WHDLoad|Default|None|20220124|
 |Wings|Works |WHDLoad |Default |Runs too fast |20220304 |
 |Winter Games|Works|WHDLoad|Default|None|20220129|
