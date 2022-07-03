@@ -59,6 +59,7 @@
 |Leander|Works |WHDLoad |Default |None |20220227|
 |Lemmings|Works |WHDLoad |Default |None |20220227|
 |Lemmings 2: The Tribes|Works |WHDLoad |Default |None |20220227|
+|Llamatron|Works|WHDLoad|Default|None|20220610|
 |Locomotion|Works|WHDLoad|Default|None|20220610|
 |Lotus 1|Works |WHDLoad | Set in GUI params 2-1-2-500 |None |20220123 |
 |Lotus 2|Works |WHDLoad |ICNT 2 NOCACHE |None |20220124 |
@@ -95,6 +96,7 @@
 |Shadow Of The Beast | Works | WHDLoad | Default | Don't skip intro! | 20220124 |
 |SimCity|Works| WHDLoad |Default|None|20220321|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)|Default|None|20220124|
+|Star Wars Return of the Jedi|Works partially|WHDLoad|Default|Far too slow to play|20220610|
 |Sly Spy Secret Agent|Works|WHDLoad|Default|None|20220127|
 |Steel Empire |Works Partially|WHDLoad|Default|Minor audio glitches, inconsistent framerate|20220610|
 |Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
