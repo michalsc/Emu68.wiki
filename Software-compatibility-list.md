@@ -36,6 +36,7 @@
 |PerfectPaint|Works|Default|||20220228|
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
 |RnoPDF|Works|Default|||20220228|
+|Scenery Animator v4.03|Works|Default|||20220816|
 |Scout|Works|Default|||20220228|
 |Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
 |SnoopDos|Works|Default|||20220228|
