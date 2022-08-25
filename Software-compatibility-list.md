@@ -35,6 +35,7 @@
 |PicShow|Works|Default|||20220228|
 |PerfectPaint|Works|Default|||20220228|
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
+|RNOArchive_68k|Works|Default|||20220802|
 |RNOEffects_68k|Works partially Just image loading works|Default||Freezes Emu68 on applying a filter|20220802|
 |RnoPDF|Works|Default|||20220228|
 |RNOPublisher_68k-RTG-1.0|Works|Default|||20220802|
