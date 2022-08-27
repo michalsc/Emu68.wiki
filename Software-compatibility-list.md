@@ -27,6 +27,7 @@
 |Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
 |MakePath (for VistaPro)|Works|Default|Emu68 crash when leaving the software?|Version 881 works|20220816|
 |MorphPlus|Works|Default|||20220228|
+|MovieShop (V3, 4.2, 4.8 and 4.9)|Works|Default||Mandatory VlabMotion card|20220802|
 |OctalMed Soundstudio 1.03c|Works|Default|||20220321|
 |OctalMed Soundstudio 2 (demo)|Works|Default|||20220321|
 |PC-Task|Works|Default|||20220228|
