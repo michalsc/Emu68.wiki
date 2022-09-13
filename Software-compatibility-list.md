@@ -5,11 +5,13 @@
 |AGA-Morph V2.2|Works|Default|||20220228|
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
 |Art Effect 4|Works|Default|||20220613|
+|Audio Master 4|Works|Default|||20220802|
 |Cinemorph 1.01|Works|Default|||20220228|
 |Delitracker 2|Works|Default|||20220321|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?) - Crash less often with build 20220321||20220228 - 20220321|
+|DSS 2.01|Works|Default|||20220802|
 |Frodo|Works|Default|||20220228|
 |fxPaint 2 and 2.01|Works|Default|| !! v2.02 does not work  !!|20220613|
 |GfxCon|Works|Default|||20220228|
@@ -27,6 +29,7 @@
 |Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
 |MakePath (for VistaPro)|Works|Default|Emu68 crash when leaving the software?|Version 881 works|20220816|
 |MorphPlus|Works|Default|||20220228|
+|Master Sound 1.1|Works|Default|||20220802|
 |MovieShop (V3, 4.2, 4.8 and 4.9)|Works|Default||Mandatory VlabMotion card|20220802|
 |OctalMed Soundstudio 1.03c|Works|Default|||20220321|
 |OctalMed Soundstudio 2 (demo)|Works|Default|||20220321|
@@ -35,6 +38,7 @@
 |Real3D V3|Works|Default|||20220228|
 |PicShow|Works|Default|||20220228|
 |PerfectPaint|Works|Default|||20220228|
+|Perfect sound 3|Works|Default|||20220802|
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
 |RNOArchive_68k|Works|Default|||20220802|
 |RNOEffects_68k|Works partially Just image loading works|Default||Freezes Emu68 on applying a filter|20220802|
@@ -46,6 +50,7 @@
 |SnoopDos|Works|Default|||20220228|
 |Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
 |ShowObj|Works|Default|||20220228|
+|Stereo Master 1.3|Works|Default|||20220802|
 |StonAmiga|works but display problem|Default|||20220527|
 |VidiAmigaRT|Works|Default||Just tested the visualization part. Not test the digitalization part.|20220613|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
