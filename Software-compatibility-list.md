@@ -28,6 +28,7 @@
 |Mame 0.34|Works|Default||Not test all games ;-)|20220228|
 |Mand2000/Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228|
 |MakePath (for VistaPro)|Works|Default|Emu68 crash when leaving the software?|Version 881 works|20220816|
+|MaxiPlan IV v4.09|Crach often, not really usable.|Default|||20220802|
 |MorphPlus|Works|Default|||20220228|
 |Master Sound 1.1|Works|Default|||20220802|
 |MovieShop (V3, 4.2, 4.8 and 4.9)|Works|Default||Mandatory VlabMotion card|20220802|
@@ -44,6 +45,7 @@
 |RNOEffects_68k|Works partially Just image loading works|Default||Freezes Emu68 on applying a filter|20220802|
 |RnoPDF|Works|Default|||20220228|
 |RNOPublisher_68k-RTG-1.0|Works|Default|||20220802|
+|Professional Calc 2.1 |Works|Default|||20220802|
 |Scenery Animator v4.03|Works|Default|||20220816|
 |Scout|Works|Default|||20220228|
 |Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
