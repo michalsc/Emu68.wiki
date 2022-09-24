@@ -54,7 +54,8 @@
 |ShowObj|Works|Default|||20220228|
 |Stereo Master 1.3|Works|Default|||20220802|
 |StonAmiga|works but display problem|Default|||20220527|
-|VidiAmigaRT|Works|Default||Just tested the visualization part. Not test the digitalization part.|20220613|
+|VidiAmigaRT 1.10|Works|Default||The Digitization and image processing part works|20220802|
+|VidiAmigaRT 3.2|Partially works|Default|I haven't looked yet!|Does not recognize the hardware part, so digitization impossible. Everything else works.|20220802|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
 
