@@ -19,6 +19,7 @@
 |4th & Inches |Works | WHDLoad | Minor graphical gliches | None | 20220905 |
 |4x4 Off Road Racing |Works | WHDLoad | None | None | 20220905 |
 |5th Gear |Works | WHDLoad | None | None | 20220905 |
+|688 Attack Sub |Works | WHDLoad | None | None | 20220905 |
 |7 Colors |Works | WHDLoad | None | None | 20220905 |
 |9 Lives |Works | WHDLoad | None | None | 20220905 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
