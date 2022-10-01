@@ -16,6 +16,9 @@
 |3D World Tennis |Works | WHDLoad | Default | None | 20220905 |
 |4D Sports Boxing |Works | WHDLoad | Default | None | 20220905 |
 |4D Sports Driving |Works | WHDLoad | Default | None | 20220905 |
+|4th & Inches |Works | WHDLoad | Minor graphical gliches | None | 20220905 |
+|4x4 Off Road Racing |Works | WHDLoad | None | None | 20220905 |
+|5th Gear |Works | WHDLoad | None | None | 20220905 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Advantage Tennis | Works | WHDLoad | Default | None | 20220610 |
