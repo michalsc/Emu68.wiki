@@ -1,6 +1,7 @@
 | Game | Status | Loader | EmuControl settings | Known issues | Emu68 version |
 |------|--------|--------|---------------------|--------------|---------------|
 |..    | ..     | ...     | ..                  | ..           | .. |
+|1000cc Turbo| Works | WHDLoad | Default | None | 20220905 |
 |1000 Miglia| Works | WHDLoad | Default | None | 20220610 |
 |1869 ECS | Works | WHDLoad | Default | None | 20220610 |
 |1943 | Works | WHDLoad | Default | None | 20220610 |
