@@ -8,6 +8,12 @@
 |1st Division Manager| Works | WHDLoad | Default | None | 20220905 |
 |20000 Leagues Under The Sea| Works | WHDLoad | Default | None | 20220905 |
 |30010 Connors Fight |Works | WHDLoad | Default | None | 20220905 |
+|3D Construction Kit |Works | WHDLoad | Default | None | 20220905 |
+|3D Galax |Works | WHDLoad | Default | None | 20220905 |
+|3D Pool |Works | WHDLoad | Default | None | 20220905 |
+|3D World Boxing |Works | WHDLoad | Default | None | 20220905 |
+|3D World Soccer |Works | WHDLoad | Default | None | 20220905 |
+|3D World Tennis |Works | WHDLoad | Default | None | 20220905 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Advantage Tennis | Works | WHDLoad | Default | None | 20220610 |
