@@ -12,7 +12,7 @@
 |3D Galax |Works | WHDLoad | Default | None | 20220905 |
 |3D Pool |Works | WHDLoad | Default | None | 20220905 |
 |3D World Boxing |Works | WHDLoad | Default | None | 20220905 |
-|3D World Soccer |Works | WHDLoad | Default | None | 20220905 |
+|3D World Soccer |Works partially | WHDLoad | Default | Players Graphical corruption| 20220905 |
 |3D World Tennis |Works | WHDLoad | Default | None | 20220905 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
