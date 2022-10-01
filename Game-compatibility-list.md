@@ -5,6 +5,9 @@
 |1000 Miglia| Works | WHDLoad | Default | None | 20220610 |
 |1869 ECS | Works | WHDLoad | Default | None | 20220610 |
 |1943 | Works | WHDLoad | Default | None | 20220610 |
+|1st Division Manager| Works | WHDLoad | Default | None | 20220905 |
+|20000 Leagues Under The Sea| Works | WHDLoad | Default | None | 20220905 |
+|30010 Connors Fight |Works | WHDLoad | Default | None | 20220905 |
 |Aaargh!|Works|WHDLoad|Default|None|20220224|
 |Addams Family |Dont Work |WHDLoad |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |  
 |Advantage Tennis | Works | WHDLoad | Default | None | 20220610 |
