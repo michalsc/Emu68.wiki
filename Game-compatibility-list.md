@@ -69,7 +69,7 @@
 |Hired Guns|Works partially|WHDLoad|Default|Campaign mode never finishes loading, training works|20220610|
 |Indiana Jones and the fate of Atlantis ADV|Works|WHDLoad|Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad |Default |None |20220125 |
-|Indianapolis 500 |Works Partially |WHDLoad|Default|Glitchy, invisible opponents?|20220124|
+|Indianapolis 500 |Works|WHDLoad|Default||20220802|
 |Indy Heat |Works |WHDLoad |Default |None |20220610|
 |James Pond 2: Robocod|Works Partially|WHDLoad|Default|Audio inaccurate|20220610|
 |Knights of the Sky|Works Partially |WHDLoad |Default |Crashes on exit |20220610|
