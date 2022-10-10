@@ -129,6 +129,7 @@
 |Tinyus|Works|Native 68k|Default|None|20220610|
 |Treasure Island Dizzy |Works |WHDLoad |Default |None |20220124 |
 |Turrican 2 |Works Partially |WHDLoad |Default |Some audio problems| 20220610 |
+|UGH!| Works |WHDLoad | Default || 20220802|
 |Valhalla and the Lord of Infinity|Works|WHDLoad|Default|None|20220610|
 |Vindicators | Works |WHDLoad | Default | SFX missing, sound problems | 20220124 |
 |Vroom|Doesn't work|WHDLoad|Default|Black/corrupt start screen|20220610|
@@ -153,6 +154,7 @@
 |Yogi's Big Clean up|Works|WHDLoad|Default|None|20220124|
 |Yogi's Great Escape|Works Partialy| WHDLoad|Default|Game works. Sound is all Glitchy|20220124
 |Yolanda (files and image version)|Works|WHDLoad|Default|None|20220124|
+|Volfied|Works|WHDLoad|Default|None|20220802|
 |Za Zelazna Brama PL|Works|WHDLoad|Default|None|20220124
 |Zac Mc Kracken|Works|WHDLoad|Default|None|20220124|
 |Zany Golf|Works|WHDLoad|Default|None|20220124|
