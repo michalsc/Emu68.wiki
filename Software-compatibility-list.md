@@ -31,7 +31,8 @@
 |MaxiPlan IV v4.09|Crach often, not really usable.|Default|||20220802|
 |MorphPlus|Works|Default|||20220228|
 |Master Sound 1.1|Works|Default|||20220802|
-|MovieShop (V3, 4.2, 4.8 and 4.9)|Works|Default||Mandatory VlabMotion card|20220802|
+|MovieShop 3.0|Works partially|Default|- reading buffer full problem, - cannot move an element on the timeline|Mandatory VlabMotion card, Acquisition OK|20220802|
+|MovieShop 4.8|Works partially|Default|- reading buffer full problem, - Guru for all types of timeline calculations|Mandatory VlabMotion card, Acquisition OK|20220802|
 |OctalMed Soundstudio 1.03c|Works|Default|||20220321|
 |OctalMed Soundstudio 2 (demo)|Works|Default|||20220321|
 |PC-Task|Works|Default|||20220228|
