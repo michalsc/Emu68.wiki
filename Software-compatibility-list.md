@@ -12,8 +12,10 @@
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?) - Crash less often with build 20220321||20220228 - 20220321|
 |DSS 2.01|Works|Default|||20220802|
+|FinalCal 1.0|Works|Default||FPU version works|20220802|
 |Frodo|Works|Default|||20220228|
 |fxPaint 2 and 2.01|Works|Default|| !! v2.02 does not work  !!|20220613|
+|Grimm 15e|Works|Default|||20220802|
 |GfxCon|Works|Default|||20220228|
 |HippoPlayer 2.45|Works|Default|||20220321|
 |Hatari V1.3.1|Works Graphics problem !|Default|Use "fullscreen" and "zoom st-low res" in the options for a correct display.||20220606|
@@ -33,6 +35,7 @@
 |Master Sound 1.1|Works|Default|||20220802|
 |MovieShop 3.0|Works partially|Default|- reading buffer full problem, - cannot move an element on the timeline|Mandatory VlabMotion card, Acquisition OK|20220802|
 |MovieShop 4.8|Works partially|Default|- reading buffer full problem, - Guru for all types of timeline calculations|Mandatory VlabMotion card, Acquisition OK|20220802|
+|Photogenisc 5.0|Works|Default|Doesn't work on BGR screens||20220802|
 |OctalMed Soundstudio 1.03c|Works|Default|||20220321|
 |OctalMed Soundstudio 2 (demo)|Works|Default|||20220321|
 |PC-Task|Works|Default|||20220228|
@@ -42,11 +45,13 @@
 |PerfectPaint|Works|Default|||20220228|
 |Perfect sound 3|Works|Default|||20220802|
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
+|Reflection V3|Works|Default|||20220802|
 |RNOArchive_68k|Works|Default|||20220802|
 |RNOEffects_68k|Works partially Just image loading works|Default||Freezes Emu68 on applying a filter|20220802|
 |RnoPDF|Works|Default|||20220228|
 |RNOPublisher_68k-RTG-1.0|Works|Default|||20220802|
 |Professional Calc 2.1 |Works|Default|||20220802|
+|Provector V2|Works|Default||FPU version works|20220802|
 |Scenery Animator v4.03|Works|Default|||20220816|
 |Scout|Works|Default|||20220228|
 |Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
@@ -59,5 +64,6 @@
 |VidiAmigaRT 3.2|Partially works|Default|I haven't looked yet!|Does not recognize the hardware part, so digitization impossible. Everything else works.|20220802|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
+|WordWorth 7b|Works|Default|||20220802|
 
 
