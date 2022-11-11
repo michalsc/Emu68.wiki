@@ -7,6 +7,7 @@
 |Art Effect 4|Works|Default|||20220613|
 |Audio Master 4|Works|Default|||20220802|
 |Cinemorph 1.01|Works|Default|||20220228|
+|Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802|
 |Delitracker 2|Works|Default|||20220321|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
@@ -42,7 +43,7 @@
 |Real3D V1.4.2|Works|Default|||20220228|
 |Real3D V3|Works|Default|||20220228|
 |PicShow|Works|Default|||20220228|
-|PerfectPaint|Works|Default|||20220228|
+|PerfectPaint|Works|Default|The 24-bit conversion to palette provokes a guru!||20220228|
 |Perfect sound 3|Works|Default|||20220802|
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
 |Reflection V3|Works|Default|||20220802|
@@ -65,5 +66,3 @@
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
 |WordWorth 7b|Works|Default|||20220802|
-
-
