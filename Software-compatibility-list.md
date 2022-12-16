@@ -68,6 +68,6 @@
 |VidiAmigaRT 3.2|Partially works|Default|I haven't looked yet!|Does not recognize the hardware part, so digitization impossible. Everything else works.|20220802|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
-|WBDoc|Works|Default|||20221213|
+|WBDock|Works|Default|||20221213|
 |WordWorth 7b|Works|Default|||20220802|
 |World construction set|Works|Default|||20221127|
