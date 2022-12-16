@@ -59,7 +59,7 @@
 |Scout|Works|Default|||20220228|
 |Smartcrash| Does not work | Default | Crashes|| 20220228 |
 |SnoopDos|Works|Default|||20220228|
-|Sculpt Animate 4D v2.09c||Default||FPU version works from version 20221213|20220228<br>20221213|
+|Sculpt Animate 4D v2.09c|Works|Default||FPU version works from version 20221213|20220228<br>20221213|
 |ShowObj|Works|Default|||20220228|
 |Stereo Master 1.3|Works|Default|||20220802|
 |StonAmiga|works but display problem|Default|||20220527|
