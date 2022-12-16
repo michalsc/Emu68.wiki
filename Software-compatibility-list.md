@@ -6,6 +6,7 @@
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
 |Art Effect 4|Works|Default|||20220613|
 |Audio Master 4|Works|Default|||20220802|
+|Avalanche 1.8|Works|Default||Require Xadmaster.library |20221213|
 |Cinemorph 1.01|Works|Default|||20220228|
 |Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802|
 |Delitracker 2|Works|Default|||20220321|
@@ -18,8 +19,9 @@
 |fxPaint 2 and 2.01|Works|Default|| !! v2.02 does not work  !!|20220613|
 |Grimm 15e|Works|Default|||20220802|
 |GfxCon|Works|Default|||20220228|
-|HippoPlayer 2.45|Works|Default|||20220321|
 |Hatari V1.3.1|Works Graphics problem !|Default|Use "fullscreen" and "zoom st-low res" in the options for a correct display.||20220606|
+|HexSee 1.0.2|Works|Default|||20221213|
+|HippoPlayer 2.45|Works|Default|||20220321|
 |Iconian 2.98u|Works|Default|||20220228|
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
 |Imagine 5.0|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505|
@@ -48,16 +50,16 @@
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228|
 |Reflection V3|Works|Default|||20220802|
 |RNOArchive_68k|Works|Default|||20220802|
-|RNOEffects_68k|Works partially Just image loading works|Default||Freezes Emu68 on applying a filter|20220802|
+|RNOEffects_68k|Works|Default|||20221213|
 |RnoPDF|Works|Default|||20220228|
 |RNOPublisher_68k-RTG-1.0|Works|Default|||20220802|
 |Professional Calc 2.1 |Works|Default|||20220802|
 |Provector V2|Works|Default||FPU version works|20220802|
 |Scenery Animator v4.03|Works|Default|||20220816|
 |Scout|Works|Default|||20220228|
-|Smartcrash    | Does not work     | Default                  | Crashes           |   | 20220228 |
+|Smartcrash| Does not work | Default | Crashes|| 20220228 |
 |SnoopDos|Works|Default|||20220228|
-|Sculpt Animate 4D v2.09c|FP version does not work|Default|||20220228|
+|Sculpt Animate 4D v2.09c||Default||FPU version works from version 20221213|20220228<br>20221213|
 |ShowObj|Works|Default|||20220228|
 |Stereo Master 1.3|Works|Default|||20220802|
 |StonAmiga|works but display problem|Default|||20220527|
@@ -66,5 +68,6 @@
 |VidiAmigaRT 3.2|Partially works|Default|I haven't looked yet!|Does not recognize the hardware part, so digitization impossible. Everything else works.|20220802|
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228|
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321|
+|WBDoc|Works|Default|||20221213|
 |WordWorth 7b|Works|Default|||20220802|
 |World construction set|Works|Default|||20221127|
