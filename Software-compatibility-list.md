@@ -12,6 +12,7 @@
 |Delitracker 2|Works|Default|||20220321|
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228|
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228|
+|Diavolo Bachup|works|Default|||20221231|
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?) - Crash less often with build 20220321||20220228 - 20220321|
 |DSS 2.01|Works|Default|||20220802|
 |FinalCal 1.0|Works|Default||FPU version works|20220802|
