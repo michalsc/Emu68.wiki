@@ -3,6 +3,7 @@
 |..    | ..     | ..                  | ..           | .. | .. |
 |ADPro 2.5|Works|Default|||20220228|
 |AGA-Morph V2.2|Works|Default|||20220228|
+|AmosPro V2|Works|Default||Sometimes a reset of Emu68 when exiting AmosPro?|20230115|
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228|
 |Art Effect 4|Works|Default|||20220613|
 |Audio Master 4|Works|Default|||20220802|
