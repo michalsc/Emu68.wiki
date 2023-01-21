@@ -63,6 +63,7 @@
 |SnoopDos|Works|Default|||20220228|
 |Sculpt Animate 4D v2.09c|Works|Default||FPU version works from version 20221213|20220228<br>20221213|
 |ShowObj|Works|Default|||20220228|
+|Soundprobe II|Works|Default|||20231501|
 |Stereo Master 1.3|Works|Default|||20220802|
 |StonAmiga|works but display problem|Default|||20220527|
 |Tornado 3D Demo<br>CU Amiga 18|works but not tested everything|Default|||20220802|
