@@ -1,4 +1,20 @@
 | Demo | Status | Loader | EmuControl settings | Known issues | Emu68 version |
 |------|--------|--------|---------------------|--------------|---------------|
 |Andromeda-Nexus 7 AGA|Not Working|WHDLoad/JST|-|Graphics glitches after the Orb part|ps32l-e6f510|
-
+|Arsenic-Fear Factor|Not Working|-|-|Ends prematurely|ps32l-e6f510|
+|Bomb-Shaft 7|Not Working|-|-|Dies quickly , pistorm doesnt recover|ps32l-e6f510|
+|Decadence-Jaeger|Not Working|-|-|Guru at the very end|ps32l-e6f510|
+|Embassy-Myster|Not Working|-|-|Doesn't start|ps32l-e6f510|
+|Ephidrena-Neon Sky|Not Working|-|-|Guru after start|ps32l-e6f510|
+|Essence-Makaveli|Not Working|-|-|Gfx corruption (Lines + others)|ps32l-e6f510|
+|FlT-Full Moon|Not Working|WHDLoad/JST|-|Way too fast|ps32l-e6f510|
+|FLT-Love|Not Working|WHDLoad/JST|-|Line 1111 Emulator on WHDLoad|ps32l-e6f510|
+|FLT-PSychedelic |Not Working|WHDLoad/JST|-|Line 1111 Emulator on WHDLoad|ps32l-e6f510|
+|Ghostown-Last Train|Not Working|-|-|Black screen, locks up rpi completely|ps32l-e6f510|
+|Haujobb-Aphrodisiae|Not Working|-|-|Guru after a while|ps32l-e6f510|
+|Haujobb-My Kingdom|Not Working|-|-|Stops with Black screen after a while|ps32l-e6f510|
+|Oxyron-Fourteen|Not Working|-|-|Beige screen|ps32l-e6f510|
+|Parallax-Drool This|Not Working|-|-|Guru after a while|ps32l-e6f510|
+|Push-Dolphins Dream|Not Working|-|-|Crash after start|ps32l-e6f510|
+|Rebels-Whammer|Not Working|-|-|White screen|ps32l-e6f510|
+|Sanity-Not Again|Not Working|-|-|Too Fast|ps32l-e6f510|
