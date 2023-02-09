@@ -18,12 +18,12 @@
 |Push-Dolphins Dream|Not Working|-|-|Crash after start|ps32l-e6f510|
 |Rebels-Whammer|Not Working|-|-|White screen|ps32l-e6f510|
 |Sanity-Not Again|Not Working|-|-|Too Fast|ps32l-e6f510|
-|Sanity-Roots 1|WHDLoad/JST|-|Freezes rPi completely|ps32l-e6f510|
-|Sanity-Roots 2|WHDLoad/JST|-|Black screen after a while|ps32l-e6f510|
-|Silicon-Mime|-|-|Gfx Glitches|ps32l-e6f510|
-|Skarla-Atome|-|-|Minor gfx glitches|ps32l-e6f510|
-|TBL-LittleNell|-|-|Completely kills rPI|ps32l-e6f510|
-|TBL-Magia|-|-|Dies after zoomer|ps32l-e6f510|
-|TBL-Ocean Machine|-|-|Guru after a while|ps32l-e6f510|
-|TBL-Silkcut|-|-|Dies middle way|ps32l-e6f510|
-|TBL-Starstruck|-|-|Dies after a few minutes, kills rPi, corrupts RTG screen|ps32l-e6f510|
+|Sanity-Roots 1|Not Working|WHDLoad/JST|-|Freezes rPi completely|ps32l-e6f510|
+|Sanity-Roots 2|Not Working|WHDLoad/JST|-|Black screen after a while|ps32l-e6f510|
+|Silicon-Mime|Not Working|-|-|Gfx Glitches|ps32l-e6f510|
+|Skarla-Atome|Not Working|-|-|Minor gfx glitches|ps32l-e6f510|
+|TBL-LittleNell|Not Working|-|-|Completely kills rPI|ps32l-e6f510|
+|TBL-Magia|Not Working|-|-|Dies after zoomer|ps32l-e6f510|
+|TBL-Ocean Machine|Not Working|-|-|Guru after a while|ps32l-e6f510|
+|TBL-Silkcut|Not Working|-|-|Dies middle way|ps32l-e6f510|
+|TBL-Starstruck|Not Working|-|-|Dies after a few minutes, kills rPi, corrupts RTG screen|ps32l-e6f510|
