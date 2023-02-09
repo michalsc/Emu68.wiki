@@ -14,6 +14,7 @@
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228| .. |
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228| .. |
 |Diavolo Bachup v3.5|works|Default|||20221231| .. |
+|DiskMaster 2.5.30a|works|Default|||20220228| 20230115 | 
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)<br>- Crash less often with build 20220321||20220228 - 20220321| .. |
 |DSS 2.01|Works|Default|||20220802| .. |
 |FinalCal 1.0|Works|Default||FPU version works|20220802| .. |
@@ -58,9 +59,9 @@
 |Professional Calc 2.1 |Works|Default|||20220802| .. |
 |Provector V2|Works|Default||FPU version works|20220802| .. |
 |Scenery Animator v4.03|Works|Default|||20220816| .. |
-|Scout|Works|Default|||20220228| .. |
+|Scout|Works|Default|||20220228| 20230115 |
 |Smartcrash| Does not work | Default | Crashes|| 20220228 | .. |
-|SnoopDos|Works|Default|||20220228| .. |
+|SnoopDos|Works|Default|||20220228| 20230115 |
 |Sculpt Animate 4D v2.09c|Works|Default||FPU version works from version 20221213|20220228<br>20221213| .. |
 |ShowObj|Works|Default|||20220228| .. |
 |Soundprobe II|Works|Default|||20231501| .. |
