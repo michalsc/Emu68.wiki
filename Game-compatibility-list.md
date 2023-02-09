@@ -119,6 +119,7 @@
 |Steel Empire |Works Partially|WHDLoad|Default|Minor audio glitches, inconsistent framerate|20220610|
 |Street Rod |Works partially |WHDLoad |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
 |Stunt Car Racer |Works Partially |WHDLoad |Default | Runs too fast, graphical problems. Runs too slowly with NOCACHE but without graphical issues |20220610 |
+|Super Cars 2 AGA|Works|JST|ICNT=1 NOCACHE S|None|ps32l-e6f510|
 |Superfrog |Works |WHDLoad |Default |None |20220124 |
 |Switchblade 2 |Dont work |WHDLoad |Default |Graphical problem: Glitch and artifacts |20220125 |
 |Teenage Queen|Doesn't work|Floppy|Default|None|20220402|
