@@ -28,7 +28,7 @@
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228|
 |Imagine 5.0|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505|
 |Imagine 5.17|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505|
-|Imagine 5.19|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505|
+|Imagine 5.19|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505<BR>ps32l-20230115|
 |InterChange_Plus|Works|Default|||20220228|
 |MAinActor 1.55|Works|Default|||20220228|
 |MAinActor Broadcast 1.04|Works|Default|||20220228|
