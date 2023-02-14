@@ -8,6 +8,7 @@
 |Art Effect 4|Works|Default|||20220613| .. |
 |Audio Master 4|Works|Default|||20220802| .. |
 |Avalanche 1.8|Works|Default||Require Xadmaster.library |20221213| .. |
+|Caligari24 v3.0a|Works|Default|||20230213| .. |
 |Cinemorph 1.01|Works|Default|||20220228| .. |
 |Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802| .. |
 |Delitracker 2|Works|Default|||20220321| .. |
