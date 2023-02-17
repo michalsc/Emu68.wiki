@@ -30,8 +30,8 @@
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228| .. |
 |Imagine 5.0|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505| .. |
 |Imagine 5.17|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505| .. |
-|Imagine 5.19|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505 |ps32l-20230115|
-|InterChange_Plus|Works|Default|||20220228| .. |
+|Imagine 5.19|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505 |20230115|
+|InterChange_Plus|Works|Default|||20220228| 20230115 |
 |MAinActor 1.55|Works|Default|||20220228| .. |
 |MAinActor Broadcast 1.04|Works|Default|||20220228| .. |
 |Mame 0.34|Works|Default||Not test all games ;-)|20220228| .. |
@@ -64,7 +64,7 @@
 |Smartcrash| Does not work | Default | Crashes|| 20220228 | .. |
 |SnoopDos|Works|Default|||20220228| 20230115 |
 |Sculpt Animate 4D v2.09c|Works|Default||FPU version works from version 20221213|20220228<br>20221213| .. |
-|ShowObj|Works|Default|||20220228| .. |
+|ShowObj|Works|Default|||20220228| 20230115 |
 |Soundprobe II|Works|Default|||20231501| .. |
 |Stereo Master 1.3|Works|Default|||20220802| .. |
 |StonAmiga|works but display problem|Default|||20220527| .. |
@@ -73,6 +73,6 @@
 |VidiAmigaRT 3.2|Partially works|Default|I haven't looked yet!|Does not recognize the hardware part, so digitization impossible. Everything else works.|20220802| .. |
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228| .. |
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321| .. |
-|WBDock|Works|Default|||20221213| .. |
+|WBDock|Works|Default|||20221213| 20230115 |
 |WordWorth 7b|Works|Default|||20220802| .. |
-|World construction set|Works|Default|||20221127| .. |
+|World construction set|Works|Default|||20221127| 20230115 |
