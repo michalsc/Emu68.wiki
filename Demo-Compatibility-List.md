@@ -3,7 +3,7 @@
 |Abyss-Extralife AGA|Partly working|ps32|-|1st part ok, then get out of synch and crash|-e6f510|
 |Andromeda-Nexus 7 AGA|Not Working|WHDLoad/JST|-|Graphics glitches after the Orb part|ps32l-e6f510|
 |Arsenic-Fear Factor|Not Working|-|-|Ends prematurely|ps32l-e6f510|
-|Artwork-Exit Planet Dust AGA|Partly working|ps32|gfx glitches, monitor go inn and out of synch|ps32l-e6f510|
+|Artwork-Exit Planet Dust AGA|Partly working|ps32|-|gfx glitches, monitor go inn and out of synch|ps32l-e6f510|
 |Bomb-Shaft 7|Not Working|-|-|Dies quickly , pistorm doesnt recover|ps32l-e6f510|
 |Decadence-Jaeger|Not Working|-|-|Guru at the very end|ps32l-e6f510|
 |Embassy-Myster|Not Working|-|-|Doesn't start|ps32l-e6f510|
