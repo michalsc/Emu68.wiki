@@ -6,7 +6,7 @@
 |Artwork-Exit Planet Dust AGA|Partly working|ps32|-|gfx glitches, monitor go inn and out of synch|ps32l-e6f510|
 |Bomb-Shaft 7|Not Working|-|-|Dies quickly , pistorm doesnt recover|ps32l-e6f510|
 |Decadence-Jaeger|Not Working|-|-|Guru at the very end|ps32l-e6f510|
-|Desert Dream|Not Working|-|-|Gfx and sound Glitches|ps32l-4373a8|
+|Desert Dream|Not Working|WHDload|-|Gfx and sound Glitches|ps32l-4373a8|
 |Embassy-Myster|Not Working|-|-|Doesn't start|ps32l-e6f510|
 |Epadrena-Knarkzilla AGA|partly working|ps32|-|plays for awhile then quit to workbench|ps32l-e6f510|
 |Ephidrena-Neon Sky|Not Working|-|-|Guru after start|ps32l-e6f510|
