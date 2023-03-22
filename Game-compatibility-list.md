@@ -47,6 +47,7 @@
 |Cannon Fodder |Works |WHDLoad |Default|None|20220124|
 |Capone |Works |WHDLoad |WHDLoad Opt. Activate CACHE |None |20220125 |
 |Daley Thompson's Olympic Challenge|Works|WHDLoad|Default|None|20220127|
+|Darkmere |Works Partially |WHDLoad |Default |Loads and runs, heavy slowdown |20230310 | 
 |Deluxe Strip Poker 2 + Data Disks|Works|WHDLoad|Default|None|20220127|
 |D/Generation |Works |WHDLoad |Default |None|20220610|
 |Diablo / DevilutionX|Works |68k port |Default|None |20220610|
