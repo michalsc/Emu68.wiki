@@ -88,6 +88,7 @@
 |Monkey Island 2 Le Chuck's Revenge |Works |WHDLoad | |Default |None |20220125 |
 |Navy Seals | Works | WHDLoad |  | CaffeineOS 845 Turtle Mode ICNT=2 NOCACHE S | None | 20220613 |
 |Nebulus |Works |WHDLoad | |CaffeineOS 845 Turtle Mode ICNT=2 NOCACHE S | None | 20220613 |
+|New Zealand Story |Dont work |WHDLoad | |Default |graphical failures in the enemies and protagonist of the game|20230310|
 |Nicky Boom|Works|WHDLoad||Default|None|20220221|
 |Nigel Mansells World Championship OCS/ECS | Works | WHDLoad |  | Default | None | 20220613 |
 |No Second Prize |Dont work |WHDLoad | |Default |Black screen, locks computer on startup|20220610|
