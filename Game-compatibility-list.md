@@ -92,6 +92,7 @@
 |Nigel Mansells World Championship OCS/ECS | Works | WHDLoad |  | Default | None | 20220613 |
 |No Second Prize |Dont work |WHDLoad | |Default |Black screen, locks computer on startup|20220610|
 |Oh No! More Lemmings|Works |WHDLoad | |Default |None |20220227|
+|Pang |Dont work |WHDLoad | |Default |Completely messed up screen|20230310|
 |Paperboy |Works |WHDLoad | |Default |None |20220125|
 |Paperboy 2 |Works |WHDLoad | |Default |None |20220125 |
 |Pinball Dreams|Works |WHDLoad | |Default |None |20220321|
