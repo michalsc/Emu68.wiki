@@ -26,7 +26,7 @@
 |Sanity-Roots 2|Not Working|WHDLoad/JST||-|Black screen after a while|ps32l-e6f510|
 |Silicon-Mime|Not Working|-||-|Gfx Glitches|ps32l-e6f510|
 |Skarla-Atome|Not Working|-||-|Minor gfx glitches|ps32l-e6f510|
-|State of the art|Not Working|-||-|Too Fast|20230310|
+|State of the art|Not Working|Whdload||-|Too Fast|20230310|
 |TBL-LittleNell|Not Working|-||-|Completely kills rPI|ps32l-e6f510|
 |TBL-Magia|Not Working|-||-|Dies after zoomer|ps32l-e6f510|
 |TBL-Ocean Machine|Not Working|-||-|Guru after a while|ps32l-e6f510|
