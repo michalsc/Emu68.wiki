@@ -132,6 +132,7 @@
 |Tinyus|Works|Native 68k||Default|None|20220610|
 |Treasure Island Dizzy |Works |WHDLoad | |Default |None |20220124 |
 |Turrican 2 |Works Partially |WHDLoad | |Default |Some audio problems| 20220610 |
+|Twintris |Dont work |WHDLoad | |Default |Physics of the pieces breaks down if the piece touches the side and slow music|20230310|
 |UGH!| Works |WHDLoad | | Default || 20220802|
 |Valhalla and the Lord of Infinity|Works|WHDLoad||Default|None|20220610|
 |Vindicators | Works |WHDLoad | | Default | SFX missing, sound problems | 20220124 |
