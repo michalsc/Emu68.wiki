@@ -51,7 +51,7 @@
 |Deluxe Strip Poker 2 + Data Disks|Works|WHDLoad||Default|None|20220127|
 |D/Generation |Works |WHDLoad | |Default |None|20220610|
 |Diablo / DevilutionX|Works |68k port | |Default|None |20220610|
-|Disposable Hero |Dont work |WHDLoad | |Default |Error 1111 after Gremlin/Euphoria Credits.ICNT2 don't fix it|20230310|
+|Disposable Hero |Dont work |WHDLoad | |Default |Error 1111 after Gremlin/Euphoria Credits.ICNT2 don't fix it. Full chip option fix it but the sound in game is fast|20230310|
 |Duck Tales The Quest For Gold|Works|WHDLoad||WHDLoad Opt. Activate CACHE|None|20220127|
 |Dungeon Master|Works|WHDLoad||WHDLoad|None|20220304|
 |Dungeon Master 2|Works|WHDLoad||WHDLoad|None|20220304|
