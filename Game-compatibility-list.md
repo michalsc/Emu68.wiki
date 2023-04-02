@@ -131,6 +131,7 @@
 |The Games Winter Edition|Works|WHDLoad||Default|None|20220127|
 |The secret of Monkey Island |Works |WHDLoad | |Default |None |20220125 |
 |Tinyus|Works|Native 68k||Default|None|20220610|
+|Toki |Works |WHDLoad | |Default |None|20230310|
 |Treasure Island Dizzy |Works |WHDLoad | |Default |None |20220124 |
 |Turrican 2 |Works Partially |WHDLoad | |Default |Some audio problems| 20220610 |
 |Twintris |Dont work |WHDLoad | |Default |Physics of the pieces breaks down if the piece touches the side and slow music|20230310|
