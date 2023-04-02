@@ -179,6 +179,6 @@
 |Zool 2 |Works |WHDLoad | |Default |None |20220123 |
 |Zoom|Works|WHDLoad||Default|Intro Plays fine,after loading screen you get a black screen. 2-1-2-500 CacheOff starts the game but graphical glitches occur|20220124|
 |ZOut|Works|WHDLoad||Default|None|20220124|
-|ZOut|Works|WHDLoad||ICNT2|After first shoot crashes without edit whdload parameters|20220124|
+|ZOut|Works|WHDLoad||ICNT2|After first shoot crashes without edit whdload parameters|20230310|
 |Zyconix|Works|WHDLoad||Default| Intro plays with Graphics Glitches. Game plays fine|20220124|
 |Zynaps |Works |WHDLoad||Default|None|20220124|
