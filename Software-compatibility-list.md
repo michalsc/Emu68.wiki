@@ -1,8 +1,10 @@
 | Name | Status | EmuControl settings | Known issues | Remark | Emu68 version | ps32l version |
 |------|--------|---------------------|--------------|--------|---------------|---------------|
 |..    | ..     | ..                  | ..           | .. | .. | .. |
+|ADiffView 2.1|Works|Default|||20230310| .. |
 |ADPro 2.5|Works|Default|||20220228| .. |
 |AGA-Morph V2.2|Works|Default|||20220228| .. |
+|Aladdin4D v3.2|Works|Default||Use modePro to have the modeler in RTG (low resolution).<br>But not possible for rendering.|20230310| .. |
 |AmosPro V2|Works|Default||Sometimes a reset of Emu68 when exiting AmosPro?|20230115| .. |
 |AmiCAD|Work|Default|||20230310| .. |
 |AmiPCB|Work|Default|||20230310| .. |
@@ -10,6 +12,7 @@
 |Art Effect 4|Works|Default|||20220613| .. |
 |Audio Master 4|Works|Default|||20220802| .. |
 |Avalanche 1.8|Works|Default||Require Xadmaster.library |20221213| .. |
+|AWeb APL 3.5.091|Works|Default|||20230310| 20230310 |
 |Caligari24 v3.0a|Works|Default|||20230213| .. |
 |Cinemorph 1.01|Works|Default|||20220228| .. |
 |Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802| .. |
@@ -19,6 +22,7 @@
 |Diavolo Bachup v3.5|works|Default|||20221231| .. |
 |DiskMaster 2.5.30a|works|Default|||20220228| 20230115 | 
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)<br>- Crash less often with build 20220321||20220228 - 20220321| .. |
+|DirDiff 5.1|Works|Default|||20230310| .. |
 |DSS 2.01|Works|Default|||20220802| .. |
 |FinalCal 1.0|Works|Default||FPU version works|20220802| .. |
 |Frodo|Works|Default|||20220228| .. |
@@ -28,6 +32,7 @@
 |Hatari V1.3.1|Works Graphics problem !|Default|Use "fullscreen" and "zoom st-low res" in the options for a correct display.||20220606| .. |
 |HexSee 1.0.2|Works|Default|||20221213| .. |
 |HippoPlayer 2.45|Works|Default|||20220321| .. |
+|IBrowse 2.5.7|Works|Default|||20230310| 20230310 |
 |Iconian 2.98u|Works|Default|||20220228| .. |
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228| .. |
 |Imagine 5.0|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505| .. |
@@ -43,6 +48,7 @@
 |MegaloSound|Does not work|Default||Guru to the execution !|20230310| .. |
 |MorphPlus|Works|Default|||20220228| .. |
 |Master Sound 1.1|Works|Default|||20220802| .. |
+|MiamiDX|Works|Default||| .. |20230310|
 |MovieShop 3.0|Works partially|Default|- reading buffer full problem<br>- cannot move an element on the timeline|Mandatory VlabMotion card, Acquisition OK|20220802| .. |
 |MovieShop 4.8|Works partially|Default|- reading buffer full problem<br>- Guru for all types of timeline calculations|Mandatory VlabMotion card, Acquisition OK|20220802| .. |
 |Photogenisc 5.0|Works|Default|Doesn't work on BGR screens||20220802| .. |
