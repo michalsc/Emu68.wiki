@@ -4,6 +4,8 @@
 |ADPro 2.5|Works|Default|||20220228| .. |
 |AGA-Morph V2.2|Works|Default|||20220228| .. |
 |AmosPro V2|Works|Default||Sometimes a reset of Emu68 when exiting AmosPro?|20230115| .. |
+|AmiCAD|Work|Default|||20230310| .. |
+|AmiPCB|Work|Default|||20230310| .. |
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228| .. |
 |Art Effect 4|Works|Default|||20220613| .. |
 |Audio Master 4|Works|Default|||20220802| .. |
@@ -38,6 +40,7 @@
 |Mand2000<br>Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228| .. |
 |MakePath (for VistaPro)|Works|Default|Emu68 crash when leaving the software?|Version 881 works|20220816| .. |
 |MaxiPlan IV v4.09|Crach often, not really usable.|Default|||20220802| .. |
+|MegaloSound|Does not work|Default||Guru to the execution !|20230310| .. |
 |MorphPlus|Works|Default|||20220228| .. |
 |Master Sound 1.1|Works|Default|||20220802| .. |
 |MovieShop 3.0|Works partially|Default|- reading buffer full problem<br>- cannot move an element on the timeline|Mandatory VlabMotion card, Acquisition OK|20220802| .. |
