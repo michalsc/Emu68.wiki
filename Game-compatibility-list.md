@@ -118,6 +118,8 @@
 |Shadow Of The Beast | Works | WHDLoad |  | Default | Don't skip intro! | 20220124 |
 |SimCity|Works| WHDLoad |  |Default|None|20220321|
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)||Default|None|20220124|
+|SpaceCrusade|Dont work| WHDLoad |  |Default|Stuck on a black screen once the mission is chosen|20230310|
+|SpaceCrusade<br>VoyageBeyind|Dont work| WHDLoad |  |Default|Stuck on a black screen once the mission is chosen|20230310|
 |Star Wars Return of the Jedi|Works partially|WHDLoad||Default|Far too slow to play|20220610|
 |Sly Spy Secret Agent|Works|WHDLoad||Default|None|20220127|
 |Steel Empire |Works Partially|WHDLoad||Default|Minor audio glitches, inconsistent framerate|20220610|
