@@ -140,6 +140,7 @@
 |Turrican 2 |Works Partially |WHDLoad | |Default |Some audio problems| 20220610 |
 |Twintris |Dont work |WHDLoad | |Default |Physics of the pieces breaks down if the piece touches the side and slow music|20230310|
 |UGH!| Works |WHDLoad | | Default || 20220802|
+|Uridium 2|Don´t work |WHDLoad | |ICNT 2 NOCACHE |The game never start, stuck in loading page with the music |20230314 |
 |Valhalla and the Lord of Infinity|Works|WHDLoad||Default|None|20220610|
 |Vindicators | Works |WHDLoad | | Default | SFX missing, sound problems | 20220124 |
 |Vroom|Doesn't work|WHDLoad||Default|Black/corrupt start screen|20220610|
