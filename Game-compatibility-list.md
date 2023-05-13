@@ -28,8 +28,8 @@
 |Agony | Works | WHDLoad |  | Default | None | 20220129 |
 |Alien3|Dont work|WHDLoad||Default|Graphical corruption, quickly crashes|20220610|
 |Alien Breed|Works|WHDLoad||Default|None|20220610|
-|Alien Breed 3D | Works | WHDLoad |  |  | None | 20230427 |
-|Alien Breed 3D2 | Works | WHDLoad |  | None  | 20230427 |
+|Alien Breed 3D | Works | WHDLoad |  | Default | None | 20230427 |
+|Alien Breed 3D2 | Works | WHDLoad |  | Default | None | 20230427 |
 |All Terrain Racing | Works | WHDLoad |  |ICNT 1 NOCACHE | None | 20220202 |
 |Altered Beast |  Works | WHDLoad |  | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Another World | Works | WHDLoad |  | Default | None | 20220129 |
