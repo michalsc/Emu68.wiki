@@ -30,7 +30,7 @@
 |Alien Breed 3D | Works | WHDLoad |  | Default | None | 20230427 |
 |Alien Breed 3D2 | Works | WHDLoad |  | Default | None | 20230427 |
 |Alien Breed|Works|WHDLoad||Default|None|20220610|
-|Alien Breed Tower Assault | Works | WHDLoad | ICNT 2 NOCACHE | Graphical corruption in game without Emuctrl modifiers | 20230427 |
+|Alien Breed Tower Assault | Works | WHDLoad | | ICNT 2 NOCACHE | Graphical corruption in game without Emuctrl modifiers | 20230427 |
 |All Terrain Racing | Works | WHDLoad |  |ICNT 1 NOCACHE | None | 20220202 |
 |Altered Beast |  Works | WHDLoad |  | ICNT 2 NOCACHE | None (Perhaps slower? Not 100% sure) | 20220129 |
 |Another World | Works | WHDLoad |  | Default | None | 20220129 |
