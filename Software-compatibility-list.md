@@ -24,7 +24,9 @@
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)<br>- Crash less often with build 20220321||20220228 - 20220321| .. |
 |DirDiff 5.1|Works|Default|||20230310| .. |
 |DSS 2.01|Works|Default|||20220802| .. |
+|Excellence! V3.0|Works|Default|||20230427| .. |
 |FinalCal 1.0|Works|Default||FPU version works|20220802| .. |
+|FinalCopy II|Works|Default|||20230427| .. |
 |Frodo|Works|Default|||20220228| .. |
 |fxPaint 2 and 2.01|Works|Default|| !! v2.02 does not work  !!|20220613| .. |
 |Grimm 15e|Works|Default|||20220802| .. |
@@ -39,6 +41,7 @@
 |Imagine 5.17|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505| .. |
 |Imagine 5.19|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505 |20230115|
 |InterChange_Plus|Works|Default|||20220228| 20230115 |
+|KindWords3|Works|Default||Does not seem to work in RTG|20230427| .. |
 |MAinActor 1.55|Works|Default|||20220228| .. |
 |MAinActor Broadcast 1.04|Works|Default|||20220228| .. |
 |Mame 0.34|Works|Default||Not test all games ;-)|20220228| .. |
@@ -67,6 +70,7 @@
 |RnoPDF|Works|Default|||20220228| .. |
 |RNOPublisher_68k-RTG-1.0|Works|Default|||20220802| .. |
 |Professional Calc 2.1 |Works|Default|||20220802| .. |
+|Protracker |Works|Default|||20230427| .. |
 |Provector V2|Works|Default||FPU version works|20220802| .. |
 |Scenery Animator v4.03|Works|Default|||20220816| .. |
 |Scout|Works|Default|||20220228| 20230115 |
