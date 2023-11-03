@@ -17,6 +17,7 @@
 |Cinemorph 1.01|Works|Default|||20220228| .. |
 |Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802| .. |
 |Delitracker 2|Works|Default|||20220321| .. |
+|Deluxe.Paint.III|Not working properly, not usable|Default|||20220228| .. |
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228| .. |
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228| .. |
 |Diavolo Bachup v3.5|works|Default|||20221231| .. |
