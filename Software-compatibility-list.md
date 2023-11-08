@@ -25,6 +25,7 @@
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)<br>- Crash less often with build 20220321||20220228 - 20220321| .. |
 |DirDiff 5.1|Works|Default|||20230310| .. |
 |DSS 2.01|Works|Default|||20220802| .. |
+|DVMaker|Works|Default|||20231018| .. |
 |Excellence! V3.0|Works|Default|||20230427| .. |
 |FinalCal 1.0|Works|Default||FPU version works|20220802| .. |
 |FinalCopy II|Works|Default|||20230427| .. |
@@ -37,6 +38,7 @@
 |HippoPlayer 2.45|Works|Default|||20220321| .. |
 |IBrowse 2.5.7|Works|Default|||20230310| 20230310 |
 |Iconian 2.98u|Works|Default|||20220228| .. |
+|ImageMaster 9.20|Works|Default|||20231018| .. |
 |Imagine 4.0|Works|Default|INT version does not work, FP version works!|Works in RTG with ModePro, "Imagine" screen use 800x600 and in the imagine config set true to "run 640x480...256 color..." and 1 for "imagine screen width:.."|20220228| .. |
 |Imagine 5.0|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505| .. |
 |Imagine 5.17|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505| .. |
@@ -49,6 +51,7 @@
 |Mand2000<br>Mand2000demo   | Works partially | Default | When switching calculation mode from int to float, it throws an 0x8000000B error | select location "paisley" for example|20220228| .. |
 |MakePath (for VistaPro)|Works|Default|Emu68 crash when leaving the software?|Version 881 works|20220816| .. |
 |MaxiPlan IV v4.09|Crach often, not really usable.|Default|||20220802| .. |
+|MediaPoint|Works|Default|||20231018| .. |
 |MegaloSound|Does not work|Default||Guru to the execution !|20230310| .. |
 |MorphPlus|Works|Default|||20220228| .. |
 |Master Sound 1.1|Works|Default|||20220802| .. |
@@ -77,6 +80,8 @@
 |Scout|Works|Default|||20220228| 20230115 |
 |Smartcrash| Does not work | Default | Crashes|| 20220228 | .. |
 |SnoopDos|Works|Default|||20220228| 20230115 |
+|Scala MM300|Does not work|Default| |Does not work under OS3.2|20231018| .. |
+|Scala MM300|work|Default| ||20231018| .. |
 |Sculpt Animate 4D v2.09c|Works|Default||FPU version works from version 20221213|20220228<br>20221213| .. |
 |ShowObj|Works|Default|||20220228| 20230115 |
 |Soundprobe II|Works|Default|||20231501| .. |
