@@ -11,6 +11,7 @@
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228| .. |
 |Art Effect 4|Works|Default|||20220613| .. |
 |Audio Master 4|Works|Default|||20220802| .. |
+|Audio Thunder v1.1|Works|Default|||20231018| .. |
 |Avalanche 1.8|Works|Default||Require Xadmaster.library |20221213| .. |
 |AWeb APL 3.5.091|Works|Default|||20230310| 20230310 |
 |Caligari24 v3.0a|Works|Default|||20230213| .. |
