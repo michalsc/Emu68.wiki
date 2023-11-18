@@ -14,6 +14,7 @@
 |Audio Thunder v1.1|Works|Default|||20231018| .. |
 |Avalanche 1.8|Works|Default||Require Xadmaster.library |20221213| .. |
 |AWeb APL 3.5.091|Works|Default|||20230310| 20230310 |
+|Board Master v1.r20|Works|Default|||20231018| .. |
 |Caligari24 v3.0a|Works|Default|||20230213| .. |
 |Cinemorph 1.01|Works|Default|||20220228| .. |
 |Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802| .. |
