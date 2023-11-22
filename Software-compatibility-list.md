@@ -71,6 +71,7 @@
 |PicShow|Works|Default|||20220228| .. |
 |PerfectPaint|Works|Default|The 24-bit conversion to palette provokes a guru!||20220228| .. |
 |Perfect sound 3|Works|Default|||20220802| .. |
+|Personal Paint 7.1|Works|Default|||20231120| .. |
 |RayStorm V2 (020)|Works|Default||Other versions don't work|20220228| .. |
 |Reflection V3|Works|Default|||20220802| .. |
 |RNOArchive_68k|Works|Default|||20220802| .. |
@@ -99,3 +100,4 @@
 |WBDock|Works|Default|||20221213| 20230115 |
 |WordWorth 7b|Works|Default|||20220802| .. |
 |World construction set|Works|Default|||20221127| 20230115 |
+|X-DVE|Works|Default|||20231120| .. |
