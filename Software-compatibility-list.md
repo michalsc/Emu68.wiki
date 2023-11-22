@@ -25,8 +25,10 @@
 |Diavolo Bachup v3.5|works|Default|||20221231| .. |
 |DiskMaster 2.5.30a|works|Default|||20220228| 20230115 | 
 |DigitalAlmanac|Partially works|Default|Crashes often (loading data?)<br>- Crash less often with build 20220321||20220228 - 20220321| .. |
+|Digi-Paint 3|Works|Default|||20231018| .. |
 |DirDiff 5.1|Works|Default|||20230310| .. |
 |DSS 2.01|Works|Default|||20220802| .. |
+|DrawStudio 2|Works|Default|||20231018| .. |
 |DVMaker|Works|Default|||20231018| .. |
 |Excellence! V3.0|Works|Default|||20230427| .. |
 |FinalCal 1.0|Works|Default||FPU version works|20220802| .. |
