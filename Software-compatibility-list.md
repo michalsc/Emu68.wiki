@@ -7,6 +7,7 @@
 |Aladdin4D v3.2|Works|Default||Use modePro to have the modeler in RTG (low resolution).<br>But not possible for rendering.|20230310| .. |
 |AmosPro V2|Works|Default||Sometimes a reset of Emu68 when exiting AmosPro?|20230115| .. |
 |AmiCAD|Work|Default|||20230310| .. |
+|AmiLab|Work|Default|||20231120| .. |
 |AmiPCB|Work|Default|||20230310| .. |
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228| .. |
 |Art Effect 4|Works|Default|||20220613| .. |
@@ -49,6 +50,7 @@
 |Imagine 5.19|works|Default|refreshing is not done when an object is moved/rotate in the editor|Doesn't work properly before build 20220505|20220505 |20230115|
 |InterChange_Plus|Works|Default|||20220228| 20230115 |
 |KindWords3|Works|Default||Does not seem to work in RTG|20230427| .. |
+|MagicBNS|partially works|Default||MagicSchematic work<br>MagicBoard freezes, guru, ...|20231120| .. |
 |MAinActor 1.55|Works|Default|||20220228| .. |
 |MAinActor Broadcast 1.04|Works|Default|||20220228| .. |
 |Mame 0.34|Works|Default||Not test all games ;-)|20220228| .. |
@@ -78,6 +80,7 @@
 |RNOEffects_68k|Works|Default|||20221213| .. |
 |RnoPDF|Works|Default|||20220228| .. |
 |RNOPublisher_68k-RTG-1.0|Works|Default|||20220802| .. |
+|PRO-BOARD|Works|Default||assign "DF1:" to the directory where the software is installed|20231120| .. |
 |Professional Calc 2.1 |Works|Default|||20220802| .. |
 |Protracker |Works|Default|||20230427| .. |
 |Provector V2|Works|Default||FPU version works|20220802| .. |
