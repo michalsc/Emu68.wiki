@@ -11,6 +11,7 @@
 |AmiPCB|Work|Default|||20230310| .. |
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228| .. |
 |Art Effect 4|Works|Default|||20220613| .. |
+|Audio Evolution 3.2 4|Works|Default|||20231120| .. |
 |Audio Master 4|Works|Default|||20220802| .. |
 |Audio Thunder v1.1|Works|Default|||20231018| .. |
 |Avalanche 1.8|Works|Default||Require Xadmaster.library |20221213| .. |
@@ -20,6 +21,7 @@
 |Cinemorph 1.01|Works|Default|||20220228| .. |
 |Chaos Pro V3.3.3|Works|Default|Some crashes (Guru) sometimes.||20220802| .. |
 |Delitracker 2|Works|Default|||20220321| .. |
+|DeluxeMusic 2.0|works|Default|||20231120| .. |
 |Deluxe.Paint.III|Not working properly, not usable|Default|||20220228| .. |
 |Deluxe.Paint.IV|works|Default|Crash with high RTG resolutions||20220228| .. |
 |Deluxe.Paint.V|works|Default|Crash with high RTG resolutions||20220228| .. |
@@ -92,6 +94,7 @@
 |Scala MM300|work|Default| ||20231018| .. |
 |Sculpt Animate 4D v2.09c|Works|Default||FPU version works from version 20221213|20220228<br>20221213| .. |
 |ShowObj|Works|Default|||20220228| 20230115 |
+|(Aegis) SONIX v4.5|Works|Default|||20231120| .. |
 |Soundprobe II|Works|Default|||20231501| .. |
 |Stereo Master 1.3|Works|Default|||20220802| .. |
 |StonAmiga|works but display problem|Default|||20220527| .. |
