@@ -9,6 +9,7 @@
 |AmiCAD|Work|Default|||20230310| .. |
 |AmiLab|Work|Default|||20231120| .. |
 |AmiPCB|Work|Default|||20230310| .. |
+|AMIRC v3.9 |Work|Default|||20231120| .. |
 |Apdf|Does not work|Default|After loading a PDF the Amiga freezes||20220228| .. |
 |Art Effect 4|Works|Default|||20220613| .. |
 |Audio Evolution 3.2 4|Works|Default|||20231120| .. |
@@ -104,6 +105,7 @@
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228| .. |
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321| .. |
 |WBDock|Works|Default|||20221213| 20230115 |
+|WookieChat v2.11 |Work|Default|||20231120| .. |
 |WordWorth 7b|Works|Default|||20220802| .. |
 |World construction set|Works|Default|||20221127| 20230115 |
 |X-DVE|Works|Default|||20231120| .. |
