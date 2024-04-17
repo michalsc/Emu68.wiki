@@ -23,7 +23,7 @@
 |7 Colors |Works | WHDLoad |  | None | None | 20220905 |
 |9 Lives |Works | WHDLoad |  | None | None | 20220905 |
 |Aaargh!|Works|WHDLoad||Default|None|20220224|
-|Addams Family |Dont Work |WHDLoad | |Default |Graphic problem: Gomez's character does not appear on the screen |20220125 |
+|Addams Family |Works |WHDLoad | |NOCACHE |Gomez doesn't appear unless you specify NOCACHE |V1.0.1 |
 |Advantage Tennis | Works | WHDLoad |  | Default | None | 20220610 |
 |Agony | Works | WHDLoad |  | Default | None | 20220129 |
 |Alien3|Dont work|WHDLoad||Default|Graphical corruption, quickly crashes|20220610|
