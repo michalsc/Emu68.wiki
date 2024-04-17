@@ -71,7 +71,7 @@
 |GrandPrix|Works |HD install||Default|None|20220124|
 |Great Giana Sisters|Works|WHDLoad||Default|None|20220127|
 |Harlequin |Works|WHDLoad||Default|None|20220610|
-|Hired Guns|Works partially|WHDLoad||Default|Campaign mode never finishes loading, training works|20220610|
+|Hired Guns|Works|WHDLoad||Default|Works|V1.0.1|
 |Indiana Jones and the fate of Atlantis ADV|Works|WHDLoad||Default|None|20220221|
 |Indiana Jones and the last crusade ADV |Works |WHDLoad | |Default |None |20220125 |
 |Indianapolis 500 |Works|WHDLoad||Default||20220802|
