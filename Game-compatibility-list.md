@@ -55,7 +55,7 @@
 |D/Generation |Works |WHDLoad | |Default |None|20220610|
 |Diablo / DevilutionX|Works |68k port | |Default|None |20220610|
 |Disposable Hero |Dont work |WHDLoad | | WHDLoad Opt. Activate CACHE |in game the music is fast|20230310|
-|Doom|Works|Native 68k||||ECS Sourceport|V1.0.1|
+|Doom|Works|Native 68k|||ECS Sourceport|V1.0.1|
 |Duck Tales The Quest For Gold|Works|WHDLoad||WHDLoad Opt. Activate CACHE|None|20220127|
 |Dungeon Master|Works|WHDLoad||WHDLoad|None|20220304|
 |Dungeon Master 2|Works|WHDLoad||WHDLoad|None|20220304|
