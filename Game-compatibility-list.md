@@ -124,7 +124,7 @@
 |SimCity 2000|Works|HD install (RTG width SimCity2000pch.lha)||Default|None|20220124|
 |Space Crusade|Works partially| WHDLoad |  |Default|Audio glitches in intro, minor graphical glitches|V1.0.1|
 |Space Crusade<br>VoyageBeyind|Dont work| WHDLoad |  |Default|Stuck on a black screen once the mission is chosen|20230310|
-|Star Wars Return of the Jedi|Works partially|WHDLoad||Default|Far too slow to play|20220610|
+|Star Wars Return of the Jedi|Works|WHDLoad||Default| None |V1.0.1|
 |Sly Spy Secret Agent|Works|WHDLoad||Default|None|20220127|
 |Steel Empire |Works Partially|WHDLoad||Default|Minor audio glitches, inconsistent framerate|20220610|
 |Street Rod |Works partially |WHDLoad | |Set in GUI params 1-1-2-2 Fast cache=Off (set after start WHDLoad game loader)|Variable speed and graphic fragments | 20220124 |
