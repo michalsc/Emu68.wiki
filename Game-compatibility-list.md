@@ -96,7 +96,7 @@
 |New Zealand Story |Dont work |WHDLoad | |Default |graphical failures in the enemies and protagonist of the game|20230310|
 |Nicky Boom|Works|WHDLoad||Default|None|20220221|
 |Nigel Mansells World Championship OCS/ECS | Works | WHDLoad |  | Default | None | 20220613 |
-|No Second Prize |Dont work |WHDLoad | |Default |Black screen, locks computer on startup|20220610|
+|No Second Prize |Works partially |WHDLoad | |NOCACHE |Minor graphical glitches in menus|V1.0.1|
 |Oh No! More Lemmings|Works |WHDLoad | |Default |None |20220227|
 |Pang |Dont work |WHDLoad | |Default |Completely messed up screen|20230310|
 |Paperboy |Works |WHDLoad | |Default |None |20220125|
