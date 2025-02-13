@@ -5,6 +5,7 @@
 |ADPro 2.5|Works|Default|||20220228| .. |
 |AGA-Morph V2.2|Works|Default|||20220228| .. |
 |Aladdin4D v3.2|Works|Default||Use modePro to have the modeler in RTG (low resolution).<br>But not possible for rendering.|20230310| .. |
+|AmigaVision| Works | ..                  | ..           | .. | 1.0.4| .. |
 |AmosPro V2|Works|Default||Sometimes a reset of Emu68 when exiting AmosPro?|20230115| .. |
 |AmiCAD|Work|Default|||20230310| .. |
 |AmiLab|Work|Default|||20231120| .. |
@@ -33,7 +34,7 @@
 |DirDiff 5.1|Works|Default|||20230310| .. |
 |DSS 2.01|Works|Default|||20220802| .. |
 |DrawStudio 2|Works|Default|||20231018| .. |
-|DVMaker|Works|Default|||20231018| .. |
+|DVMaker|Works|Default||Loading fonts doesn't seem to work|20231018| .. |
 |Excellence! V3.0|Works|Default|||20230427| .. |
 |FinalCal 1.0|Works|Default||FPU version works|20220802| .. |
 |FinalCopy II|Works|Default|||20230427| .. |
@@ -103,6 +104,7 @@
 |VidiAmigaRT 1.10|Works|Default||The Digitization and image processing part works|20220802| .. |
 |VidiAmigaRT 3.2|Partially works|Default|I haven't looked yet!|Does not recognize the hardware part, so digitization impossible. Everything else works.|20220802| .. |
 |VistaPro3.0|Works|Default||You have to make modifications for it to work with the RTC (modify the executable file with a Hexa editor, search for "workbench" replace it with "fackbench" and create a "fackbench" screen with modepro "Pal High resolution")|20220228| .. |
+|video_generic_master|Does not work| Default | GURU | .. | 1.0.4 | .. |
 |Wazp3D|Works|Default||(Wazp3D is a library intended to be compatible with the famous Warp3D.library )|20220321| .. |
 |WBDock|Works|Default|||20221213| 20230115 |
 |WookieChat v2.11 |Work|Default|||20231120| .. |
