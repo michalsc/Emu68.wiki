@@ -5,7 +5,7 @@
 |ADPro 2.5|Works|Default|||20220228| .. |
 |AGA-Morph V2.2|Works|Default|||20220228| .. |
 |Aladdin4D v3.2|Works|Default||Use modePro to have the modeler in RTG (low resolution).<br>But not possible for rendering.|20230310| .. |
-|AmigaVision| Works | ..                  | ..           | .. | 1.0.4| .. |
+|AmigaVision 2.04| Works | ..                  | ..           | .. | 1.0.4| .. |
 |AmosPro V2|Works|Default||Sometimes a reset of Emu68 when exiting AmosPro?|20230115| .. |
 |AmiCAD|Work|Default|||20230310| .. |
 |AmiLab|Work|Default|||20231120| .. |
@@ -87,6 +87,7 @@
 |PRO-BOARD|Works|Default||assign "DF1:" to the directory where the software is installed|20231120| .. |
 |Professional Calc 2.1 |Works|Default|||20220802| .. |
 |Protracker |Works|Default|||20230427| .. |
+|ProTitler Video v1.0| Work | ..                  | .. | .. | 1.0.4 | .. |
 |Provector V2|Works|Default||FPU version works|20220802| .. |
 |Scenery Animator v4.03|Works|Default|||20220816| .. |
 |Scout|Works|Default|||20220228| 20230115 |
